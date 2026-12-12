@@ -27,6 +27,8 @@ import sys
 from typing import Dict, List, Tuple
 import warnings
 
+import matplotlib
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -125,141 +127,158 @@ def generate_telecom_dataset(
     n_clusters: int = TOTAL_CLUSTERS,
     seed: int = RANDOM_SEED,
 ) -> pd.DataFrame:
-    """Gera base analítica realista de 500 clusters FTTH em 5 regionais."""
+    """Gera base analítica 100% vetorizada de clusters FTTH em 5 regionais."""
     rng = np.random.default_rng(seed)
 
-    regionais = [
-        ("Grande São Paulo (SP)", 0.28, 0.14, 18.0),
-        ("Rio & Baixada (RJ)", 0.20, 0.18, 10.0),
-        ("Minas Gerais (MG)", 0.18, 0.24, 4.0),
-        ("Sul Integrado (PR/SC)", 0.18, 0.21, 8.0),
-        ("Nordeste Litoral (BA/PE)", 0.16, 0.34, -6.0),
+    reg_names = [
+        "Grande São Paulo (SP)",
+        "Rio & Baixada (RJ)",
+        "Minas Gerais (MG)",
+        "Sul Integrado (PR/SC)",
+        "Nordeste Litoral (BA/PE)",
     ]
-    reg_names = [r[0] for r in regionais]
-    reg_probs = [r[1] for r in regionais]
-    reg_map = {r[0]: (r[2], r[3]) for r in regionais}
+    reg_probs = [0.28, 0.20, 0.18, 0.18, 0.16]
 
-    rows: List[Dict[str, object]] = []
-    for idx in range(n_clusters):
-        cluster_id = f"CTO-{3001 + idx}"
-        regional = str(rng.choice(reg_names, p=reg_probs))
-        base_ocioso, arpu_bias = reg_map[regional]
+    cluster_ids = np.array([f"CTO-{3001 + idx}" for idx in range(n_clusters)])
+    regionais_arr = rng.choice(reg_names, size=n_clusters, p=reg_probs)
 
-        tech = str(
-            rng.choice(
-                ["FTTH XGS-PON", "FTTH GPON", "FWA 5G"],
-                p=[0.26, 0.62, 0.12],
-            )
-        )
-        wifi6 = bool(
-            rng.random() < (0.78 if tech == "FTTH XGS-PON" else 0.24)
-        )
+    base_ocioso = np.select(
+        [
+            regionais_arr == reg_names[0],
+            regionais_arr == reg_names[1],
+            regionais_arr == reg_names[2],
+            regionais_arr == reg_names[3],
+        ],
+        [0.14, 0.18, 0.24, 0.21],
+        default=0.34,
+    )
+    arpu_bias = np.select(
+        [
+            regionais_arr == reg_names[0],
+            regionais_arr == reg_names[1],
+            regionais_arr == reg_names[2],
+            regionais_arr == reg_names[3],
+        ],
+        [18.0, 10.0, 4.0, 8.0],
+        default=-6.0,
+    )
 
-        if wifi6 and rng.random() < 0.72:
-            plano = "Fibra 1 Gbps + Wi-Fi 6"
-            arpu_base = 144.9
-        elif rng.random() < 0.56:
-            plano = "Fibra 600 Mbps"
-            arpu_base = 114.9
-        else:
-            plano = "Fibra 300 Mbps"
-            arpu_base = 92.9
+    techs = rng.choice(
+        ["FTTH XGS-PON", "FTTH GPON", "FWA 5G"],
+        size=n_clusters,
+        p=[0.26, 0.62, 0.12],
+    )
+    is_xgs = techs == "FTTH XGS-PON"
+    is_fwa = techs == "FWA 5G"
 
-        portas = 128 if tech == "FWA 5G" else int(rng.choice([192, 256]))
-        if rng.random() < base_ocioso:
-            ocupacao_pct = round(float(rng.uniform(22.0, 44.0)), 1)
-        else:
-            ocupacao_pct = round(float(rng.uniform(46.0, 90.0)), 1)
+    wifi6 = rng.random(n_clusters) < np.where(is_xgs, 0.78, 0.24)
 
-        assinantes = max(18, int(round((ocupacao_pct / 100.0) * portas)))
+    r_plano = rng.random(n_clusters)
+    plano = np.select(
+        [wifi6 & (r_plano < 0.72), rng.random(n_clusters) < 0.56],
+        ["Fibra 1 Gbps + Wi-Fi 6", "Fibra 600 Mbps"],
+        default="Fibra 300 Mbps",
+    )
+    arpu_base = np.select(
+        [plano == "Fibra 1 Gbps + Wi-Fi 6", plano == "Fibra 600 Mbps"],
+        [144.9, 114.9],
+        default=92.9,
+    )
 
-        if tech == "FTTH XGS-PON":
-            rx_dbm = round(float(-18.5 - rng.uniform(0.0, 5.2)), 2)
-        else:
-            p_opt = rng.random()
-            if p_opt < 0.23:
-                rx_dbm = round(float(-27.2 - rng.uniform(0.0, 3.1)), 2)
-            elif p_opt < 0.54:
-                rx_dbm = round(float(-23.3 - rng.uniform(0.0, 3.6)), 2)
-            else:
-                rx_dbm = round(float(-19.2 - rng.uniform(0.0, 3.6)), 2)
+    portas = np.where(is_fwa, 128, rng.choice([192, 256], size=n_clusters))
+    ocupacao_pct = np.round(
+        np.where(
+            rng.random(n_clusters) < base_ocioso,
+            rng.uniform(22.0, 44.0, size=n_clusters),
+            rng.uniform(46.0, 90.0, size=n_clusters),
+        ),
+        1,
+    )
+    assinantes = np.maximum(18, np.round((ocupacao_pct / 100.0) * portas).astype(int))
 
-        arpu_rs = round(
-            max(79.9, arpu_base + arpu_bias + float(rng.uniform(-7.0, 7.0))),
-            2,
-        )
+    p_opt = rng.random(n_clusters)
+    rx_non_xgs = np.select(
+        [p_opt < 0.23, p_opt < 0.54],
+        [
+            -27.2 - rng.uniform(0.0, 3.1, size=n_clusters),
+            -23.3 - rng.uniform(0.0, 3.6, size=n_clusters),
+        ],
+        default=-19.2 - rng.uniform(0.0, 3.6, size=n_clusters),
+    )
+    rx_dbm = np.round(
+        np.where(is_xgs, -18.5 - rng.uniform(0.0, 5.2, size=n_clusters), rx_non_xgs),
+        2,
+    )
 
-        fator_optico = (
-            2.85
-            if rx_dbm < RX_CRITICO_DBM
-            else 1.65 if rx_dbm < RX_DEGRADADO_DBM else 0.72
-        )
-        fator_wifi = 0.65 if wifi6 else 1.25
-        chamados_mes = max(
-            4,
-            int(
-                round(
-                    assinantes * 0.08 * fator_optico * fator_wifi
-                    + rng.uniform(0.0, 8.0)
-                )
-            ),
-        )
-        prop_visita = 0.44 if rx_dbm < RX_CRITICO_DBM else 0.28
-        truck_rolls_mes = max(1, int(round(chamados_mes * prop_visita)))
-        custo_truck_anual = round(
-            truck_rolls_mes * 12 * COST_PER_TRUCK_ROLL_RS,
-            2,
-        )
+    arpu_rs = np.round(
+        np.maximum(79.9, arpu_base + arpu_bias + rng.uniform(-7.0, 7.0, size=n_clusters)),
+        2,
+    )
 
-        if rx_dbm < RX_CRITICO_DBM:
-            churn_base = float(rng.uniform(4.15, 5.60))
-        elif rx_dbm < RX_DEGRADADO_DBM:
-            churn_base = float(rng.uniform(2.35, 3.20))
-        else:
-            churn_base = float(rng.uniform(1.02, 1.60))
+    is_rx_crit = rx_dbm < RX_CRITICO_DBM
+    is_rx_deg = rx_dbm < RX_DEGRADADO_DBM
 
-        if wifi6:
-            churn_base *= 0.74
-        if ocupacao_pct < 45.0:
-            churn_base += 0.25
+    fator_optico = np.select([is_rx_crit, is_rx_deg], [2.85, 1.65], default=0.72)
+    fator_wifi = np.where(wifi6, 0.65, 1.25)
+    chamados_mes = np.maximum(
+        4,
+        np.round(
+            assinantes * 0.08 * fator_optico * fator_wifi
+            + rng.uniform(0.0, 8.0, size=n_clusters)
+        ).astype(int),
+    )
+    prop_visita = np.where(is_rx_crit, 0.44, 0.28)
+    truck_rolls_mes = np.maximum(1, np.round(chamados_mes * prop_visita).astype(int))
+    custo_truck_anual = np.round(truck_rolls_mes * 12 * COST_PER_TRUCK_ROLL_RS, 2)
 
-        churn_pct = round(min(6.8, max(0.75, churn_base)), 2)
-        perda_churn_anual = round(
-            assinantes * (churn_pct / 100.0) * 12.0 * arpu_rs,
-            2,
-        )
+    churn_base = np.select(
+        [is_rx_crit, is_rx_deg],
+        [
+            rng.uniform(4.15, 5.60, size=n_clusters),
+            rng.uniform(2.35, 3.20, size=n_clusters),
+        ],
+        default=rng.uniform(1.02, 1.60, size=n_clusters),
+    )
+    churn_base = np.where(wifi6, churn_base * 0.74, churn_base) + np.where(
+        ocupacao_pct < 45.0, 0.25, 0.0
+    )
+    churn_pct = np.round(np.clip(churn_base, 0.75, 6.8), 2)
+    perda_churn_anual = np.round(
+        assinantes * (churn_pct / 100.0) * 12.0 * arpu_rs, 2
+    )
 
-        nps_base = (
-            float(rng.uniform(22, 38))
-            if rx_dbm < RX_CRITICO_DBM
-            else float(rng.uniform(46, 60))
-            if rx_dbm < RX_DEGRADADO_DBM
-            else float(rng.uniform(68, 86))
-        )
-        nps_rede = min(92, max(10, int(round(nps_base + (7 if wifi6 else 0)))))
+    nps_base = np.select(
+        [is_rx_crit, is_rx_deg],
+        [
+            rng.uniform(22.0, 38.0, size=n_clusters),
+            rng.uniform(46.0, 60.0, size=n_clusters),
+        ],
+        default=rng.uniform(68.0, 86.0, size=n_clusters),
+    )
+    nps_rede = np.clip(
+        np.round(nps_base + np.where(wifi6, 7.0, 0.0)).astype(int), 10, 92
+    )
 
-        rows.append(
-            {
-                "cluster_id": cluster_id,
-                "regional_uf": regional,
-                "tecnologia_acesso": tech,
-                "plano_predominante": plano,
-                "assinantes_ativos": assinantes,
-                "portas_cto_instaladas": portas,
-                "ocupacao_cto_pct": ocupacao_pct,
-                "potencia_rx_media_dbm": rx_dbm,
-                "possui_wifi6_mesh": int(wifi6),
-                "chamados_suporte_mes": chamados_mes,
-                "truck_rolls_mes": truck_rolls_mes,
-                "custo_truck_roll_anual_rs": custo_truck_anual,
-                "arpu_mensal_rs": arpu_rs,
-                "churn_mensal_pct": churn_pct,
-                "receita_perdida_churn_anual_rs": perda_churn_anual,
-                "nps_rede": nps_rede,
-            }
-        )
-
-    df = pd.DataFrame(rows)
+    df = pd.DataFrame(
+        {
+            "cluster_id": cluster_ids,
+            "regional_uf": regionais_arr,
+            "tecnologia_acesso": techs,
+            "plano_predominante": plano,
+            "assinantes_ativos": assinantes,
+            "portas_cto_instaladas": portas,
+            "ocupacao_cto_pct": ocupacao_pct,
+            "potencia_rx_media_dbm": rx_dbm,
+            "possui_wifi6_mesh": wifi6.astype(int),
+            "chamados_suporte_mes": chamados_mes,
+            "truck_rolls_mes": truck_rolls_mes,
+            "custo_truck_roll_anual_rs": custo_truck_anual,
+            "arpu_mensal_rs": arpu_rs,
+            "churn_mensal_pct": churn_pct,
+            "receita_perdida_churn_anual_rs": perda_churn_anual,
+            "nps_rede": nps_rede,
+        }
+    )
     # Classificações vetorizadas de alta performance via np.select
     df["saude_optica"] = classify_optical_health_vectorized(
         df["potencia_rx_media_dbm"]

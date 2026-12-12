@@ -11,7 +11,8 @@ import pytest
 import pandas as pd
 import numpy as np
 
-# Ensure root directory and module directory are importable
+# Ensure module directory and root directory are importable
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 from pipeline_telecom_ftth_analytics import (

@@ -1,501 +1,501 @@
-cluster_id,regional_uf,tecnologia_acesso,plano_predominante,assinantes_ativos,portas_cto_instaladas,ocupacao_cto_pct,faixa_ocupacao_cto,potencia_rx_media_dbm,saude_optica,possui_wifi6_mesh,chamados_suporte_mes,truck_rolls_mes,custo_truck_roll_anual_rs,arpu_mensal_rs,churn_mensal_pct,receita_perdida_churn_anual_rs,perda_total_anual_rs,nps_rede
-CTO-3001,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 300 Mbps",163,192,85.1,"Alta Densidade (>= 75%)",-19.03,"Nominal (>= -23.0 dBm)",1,9,3,8640,102.49,0.77,1544,10184,78
-CTO-3002,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",146,256,56.9,"Maturação (45% - 74.9%)",-21.41,"Nominal (>= -23.0 dBm)",0,17,5,14400,117.41,1.38,2839,17239,72
-CTO-3003,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",58,256,22.6,"Ociosa (< 45%)",-25.53,"Degradado (-23.1 a -27.0 dBm)",1,10,3,8640,155.98,2.3,2497,11137,56
-CTO-3004,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",229,256,89.5,"Alta Densidade (>= 75%)",-25.32,"Degradado (-23.1 a -27.0 dBm)",1,22,6,17280,157.15,2.03,8767,26047,64
-CTO-3005,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",116,192,60.6,"Maturação (45% - 74.9%)",-22.27,"Nominal (>= -23.0 dBm)",0,9,3,8640,90.88,1.51,1910,10550,79
-CTO-3006,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",172,192,89.5,"Alta Densidade (>= 75%)",-20.74,"Nominal (>= -23.0 dBm)",1,14,4,11520,166.84,1.01,3478,14998,86
-CTO-3007,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",192,256,75.1,"Alta Densidade (>= 75%)",-22.06,"Nominal (>= -23.0 dBm)",1,8,2,5760,159.3,0.86,3156,8916,78
-CTO-3008,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",56,192,29.1,"Ociosa (< 45%)",-21.48,"Nominal (>= -23.0 dBm)",0,8,2,5760,102.12,1.6,1098,6858,68
-CTO-3009,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",139,256,54.4,"Maturação (45% - 74.9%)",-24.61,"Degradado (-23.1 a -27.0 dBm)",0,30,8,23040,125.89,2.9,6090,29130,49
-CTO-3010,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",129,256,50.3,"Maturação (45% - 74.9%)",-19.39,"Nominal (>= -23.0 dBm)",0,11,3,8640,89.91,1.3,1809,10449,73
-CTO-3011,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",122,256,47.8,"Maturação (45% - 74.9%)",-25.93,"Degradado (-23.1 a -27.0 dBm)",1,17,5,14400,124.31,1.92,3494,17894,53
-CTO-3012,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",222,256,86.7,"Alta Densidade (>= 75%)",-23.13,"Degradado (-23.1 a -27.0 dBm)",1,23,6,17280,146.78,1.88,7351,24631,66
-CTO-3013,"Grande São Paulo (SP)","FWA 5G","Fibra 300 Mbps",83,128,64.5,"Maturação (45% - 74.9%)",-20.07,"Nominal (>= -23.0 dBm)",0,10,3,8640,116.35,1.05,1217,9857,69
-CTO-3014,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 300 Mbps",186,256,72.8,"Maturação (45% - 74.9%)",-20.84,"Nominal (>= -23.0 dBm)",0,14,4,11520,102.61,1.4,3206,14726,80
-CTO-3015,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",202,256,79,"Alta Densidade (>= 75%)",-20.57,"Nominal (>= -23.0 dBm)",0,18,5,14400,104.69,1.55,3933,18333,83
-CTO-3016,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 600 Mbps",111,192,57.8,"Maturação (45% - 74.9%)",-23.05,"Degradado (-23.1 a -27.0 dBm)",1,13,4,11520,123.54,1.95,3209,14729,63
-CTO-3017,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",89,192,46.3,"Maturação (45% - 74.9%)",-19.8,"Nominal (>= -23.0 dBm)",1,6,2,5760,142.39,1.13,1718,7478,81
-CTO-3018,"Rio & Baixada (RJ)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",127,192,66.2,"Maturação (45% - 74.9%)",-27.75,"Crítico (< -27.0 dBm)",1,25,11,31680,160.67,3.11,7615,39295,30
-CTO-3019,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",79,256,30.7,"Ociosa (< 45%)",-25.87,"Degradado (-23.1 a -27.0 dBm)",0,21,6,17280,124.16,3.13,3684,20964,57
-CTO-3020,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",138,192,72,"Maturação (45% - 74.9%)",-20.89,"Nominal (>= -23.0 dBm)",1,12,3,8640,144.9,0.78,1872,10512,85
-CTO-3021,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",96,192,50,"Maturação (45% - 74.9%)",-29.36,"Crítico (< -27.0 dBm)",0,35,15,43200,96.93,5.16,5762,48962,26
-CTO-3022,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",152,192,79.2,"Alta Densidade (>= 75%)",-22.28,"Nominal (>= -23.0 dBm)",1,8,2,5760,152.98,0.76,2121,7881,75
-CTO-3023,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",201,256,78.7,"Alta Densidade (>= 75%)",-21.58,"Nominal (>= -23.0 dBm)",0,20,6,17280,94.11,1.56,3541,20821,79
-CTO-3024,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",49,192,25.6,"Ociosa (< 45%)",-21.98,"Nominal (>= -23.0 dBm)",0,6,2,5760,112.15,1.71,1128,6888,77
-CTO-3025,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",131,192,68.4,"Maturação (45% - 74.9%)",-20.87,"Nominal (>= -23.0 dBm)",0,14,4,11520,136.43,1.48,3174,14694,75
-CTO-3026,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",98,192,51,"Maturação (45% - 74.9%)",-26.01,"Degradado (-23.1 a -27.0 dBm)",0,20,6,17280,104.91,2.44,3010,20290,49
-CTO-3027,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",200,256,78.2,"Alta Densidade (>= 75%)",-20.21,"Nominal (>= -23.0 dBm)",0,16,4,11520,106.34,1.29,3292,14812,81
-CTO-3028,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 300 Mbps",152,256,59.5,"Maturação (45% - 74.9%)",-22.98,"Nominal (>= -23.0 dBm)",0,14,4,11520,107.43,1.43,2802,14322,75
-CTO-3029,"Rio & Baixada (RJ)","FWA 5G","Fibra 300 Mbps",88,128,69,"Maturação (45% - 74.9%)",-21.03,"Nominal (>= -23.0 dBm)",0,14,4,11520,100.56,1.41,1497,13017,75
-CTO-3030,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",140,256,54.8,"Maturação (45% - 74.9%)",-29.98,"Crítico (< -27.0 dBm)",1,28,12,34560,116.41,4.14,8097,42657,36
-CTO-3031,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",121,256,47.3,"Maturação (45% - 74.9%)",-23.76,"Degradado (-23.1 a -27.0 dBm)",1,15,4,11520,159.04,2.25,5196,16716,57
-CTO-3032,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",144,256,56.1,"Maturação (45% - 74.9%)",-26.2,"Degradado (-23.1 a -27.0 dBm)",1,15,4,11520,161.47,2.05,5720,17240,58
-CTO-3033,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",67,256,26.2,"Ociosa (< 45%)",-23.66,"Degradado (-23.1 a -27.0 dBm)",1,12,3,8640,142.77,2.56,2939,11579,55
-CTO-3034,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",63,192,32.7,"Ociosa (< 45%)",-21.14,"Nominal (>= -23.0 dBm)",1,6,2,5760,156.83,1.22,1446,7206,89
-CTO-3035,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 300 Mbps",98,192,51.2,"Maturação (45% - 74.9%)",-19.35,"Nominal (>= -23.0 dBm)",1,8,2,5760,112.51,0.95,1257,7017,91
-CTO-3036,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",157,192,81.6,"Alta Densidade (>= 75%)",-26.84,"Degradado (-23.1 a -27.0 dBm)",0,29,8,23040,134.79,3.11,7898,30938,53
-CTO-3037,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",126,192,65.7,"Maturação (45% - 74.9%)",-29.08,"Crítico (< -27.0 dBm)",0,41,18,51840,128.34,4.21,8170,60010,32
-CTO-3038,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",103,192,53.5,"Maturação (45% - 74.9%)",-29.42,"Crítico (< -27.0 dBm)",1,21,9,25920,115.17,3.75,5338,31258,40
-CTO-3039,"Grande São Paulo (SP)","FWA 5G","Fibra 600 Mbps",94,128,73.5,"Maturação (45% - 74.9%)",-19.7,"Nominal (>= -23.0 dBm)",0,9,3,8640,128.85,1.18,1715,10355,69
-CTO-3040,"Sul Integrado (PR/SC)","FWA 5G","Fibra 300 Mbps",83,128,65,"Maturação (45% - 74.9%)",-26.76,"Degradado (-23.1 a -27.0 dBm)",0,16,4,11520,105.43,2.49,2615,14135,59
-CTO-3041,"Sul Integrado (PR/SC)","FWA 5G","Fibra 600 Mbps",80,128,62.4,"Maturação (45% - 74.9%)",-29.65,"Crítico (< -27.0 dBm)",0,31,14,40320,129.26,4.92,6105,46425,38
-CTO-3042,"Minas Gerais (MG)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",105,192,54.8,"Maturação (45% - 74.9%)",-20.73,"Nominal (>= -23.0 dBm)",1,8,2,5760,147.92,0.78,1454,7214,86
-CTO-3043,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 300 Mbps",131,256,51.1,"Maturação (45% - 74.9%)",-23.49,"Degradado (-23.1 a -27.0 dBm)",0,28,8,23040,107.65,2.63,4451,27491,50
-CTO-3044,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",82,256,32,"Ociosa (< 45%)",-22.71,"Nominal (>= -23.0 dBm)",0,13,4,11520,97.4,1.61,1543,13063,71
-CTO-3045,"Minas Gerais (MG)","FWA 5G","Fibra 1 Gbps + Wi-Fi 6",88,128,68.6,"Maturação (45% - 74.9%)",-30.19,"Crítico (< -27.0 dBm)",1,16,7,20160,142.45,3.8,5716,25876,37
-CTO-3046,"Grande São Paulo (SP)","FWA 5G","Fibra 600 Mbps",70,128,54.3,"Maturação (45% - 74.9%)",-23.48,"Degradado (-23.1 a -27.0 dBm)",0,14,4,11520,129.35,2.76,2999,14519,57
-CTO-3047,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",81,256,31.7,"Ociosa (< 45%)",-20.87,"Nominal (>= -23.0 dBm)",0,8,2,5760,130.59,1.79,2272,8032,77
-CTO-3048,"Sul Integrado (PR/SC)","FWA 5G","Fibra 600 Mbps",73,128,57.4,"Maturação (45% - 74.9%)",-24.94,"Degradado (-23.1 a -27.0 dBm)",0,20,6,17280,121.72,3.13,3337,20617,54
-CTO-3049,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",93,256,36.3,"Ociosa (< 45%)",-19.42,"Nominal (>= -23.0 dBm)",1,9,3,8640,116.84,1.28,1669,10309,82
-CTO-3050,"Minas Gerais (MG)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",187,256,73.1,"Maturação (45% - 74.9%)",-19.74,"Nominal (>= -23.0 dBm)",1,11,3,8640,147.01,1.12,3695,12335,90
-CTO-3051,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",52,192,27.2,"Ociosa (< 45%)",-20.03,"Nominal (>= -23.0 dBm)",1,5,1,2880,125.06,1.35,1054,3934,87
-CTO-3052,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",169,192,88.1,"Alta Densidade (>= 75%)",-26.18,"Degradado (-23.1 a -27.0 dBm)",0,35,10,28800,97.47,2.6,5139,33939,54
-CTO-3053,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",192,256,75.1,"Alta Densidade (>= 75%)",-27.74,"Crítico (< -27.0 dBm)",0,62,27,77760,84.3,4.86,9439,87199,34
-CTO-3054,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",129,192,67.2,"Maturação (45% - 74.9%)",-26.26,"Degradado (-23.1 a -27.0 dBm)",0,28,8,23040,127.85,2.58,5106,28146,57
-CTO-3055,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",124,192,64.7,"Maturação (45% - 74.9%)",-28.02,"Crítico (< -27.0 dBm)",0,42,18,51840,120.76,5.31,9542,61382,22
-CTO-3056,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",131,192,68,"Maturação (45% - 74.9%)",-20.76,"Nominal (>= -23.0 dBm)",1,8,2,5760,148.76,0.9,2105,7865,78
-CTO-3057,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",82,192,42.9,"Ociosa (< 45%)",-19.75,"Nominal (>= -23.0 dBm)",1,10,3,8640,139.08,1.36,1861,10501,82
-CTO-3058,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",50,192,25.8,"Ociosa (< 45%)",-22.4,"Nominal (>= -23.0 dBm)",0,7,2,5760,84.21,1.33,672,6432,83
-CTO-3059,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",155,192,80.6,"Alta Densidade (>= 75%)",-19.49,"Nominal (>= -23.0 dBm)",0,17,5,14400,109.77,1.22,2491,16891,82
-CTO-3060,"Rio & Baixada (RJ)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",162,192,84.3,"Alta Densidade (>= 75%)",-26.38,"Degradado (-23.1 a -27.0 dBm)",1,17,5,14400,154.99,1.93,5815,20215,57
-CTO-3061,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",142,256,55.4,"Maturação (45% - 74.9%)",-25.31,"Degradado (-23.1 a -27.0 dBm)",0,30,8,23040,93.97,2.82,4516,27556,52
-CTO-3062,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 300 Mbps",173,192,89.9,"Alta Densidade (>= 75%)",-23.22,"Degradado (-23.1 a -27.0 dBm)",0,30,8,23040,116.6,2.94,7117,30157,49
-CTO-3063,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",137,256,53.4,"Maturação (45% - 74.9%)",-25.51,"Degradado (-23.1 a -27.0 dBm)",0,25,7,20160,125.88,2.92,6043,26203,51
-CTO-3064,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",172,192,89.5,"Alta Densidade (>= 75%)",-21.67,"Nominal (>= -23.0 dBm)",1,8,2,5760,147.29,0.87,2645,8405,82
-CTO-3065,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 300 Mbps",67,192,35,"Ociosa (< 45%)",-23.11,"Degradado (-23.1 a -27.0 dBm)",0,17,5,14400,103.68,3.17,2642,17042,54
-CTO-3066,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",100,192,52.2,"Maturação (45% - 74.9%)",-19.95,"Nominal (>= -23.0 dBm)",0,15,4,11520,132.23,1.27,2015,13535,69
-CTO-3067,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",86,256,33.5,"Ociosa (< 45%)",-21.53,"Nominal (>= -23.0 dBm)",0,14,4,11520,111.08,1.46,1674,13194,79
-CTO-3068,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 600 Mbps",96,256,37.6,"Ociosa (< 45%)",-19.86,"Nominal (>= -23.0 dBm)",0,8,2,5760,126.39,1.38,2009,7769,84
-CTO-3069,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",184,256,71.8,"Maturação (45% - 74.9%)",-26.66,"Degradado (-23.1 a -27.0 dBm)",0,33,9,25920,133.33,2.56,7536,33456,50
-CTO-3070,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 300 Mbps",128,256,50,"Maturação (45% - 74.9%)",-19.52,"Nominal (>= -23.0 dBm)",0,15,4,11520,83.21,1.12,1431,12951,72
-CTO-3071,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",142,192,73.7,"Maturação (45% - 74.9%)",-22.35,"Nominal (>= -23.0 dBm)",0,13,4,11520,80.09,1.54,2102,13622,84
-CTO-3072,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",54,192,27.9,"Ociosa (< 45%)",-20.24,"Nominal (>= -23.0 dBm)",1,8,2,5760,154.48,1.24,1241,7001,80
-CTO-3073,"Minas Gerais (MG)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",128,256,49.9,"Maturação (45% - 74.9%)",-30.07,"Crítico (< -27.0 dBm)",1,26,11,31680,154.85,3.99,9490,41170,41
-CTO-3074,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",120,192,62.5,"Maturação (45% - 74.9%)",-25.84,"Degradado (-23.1 a -27.0 dBm)",1,16,4,11520,85.44,2.28,2805,14325,64
-CTO-3075,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",75,192,39.2,"Ociosa (< 45%)",-21.88,"Nominal (>= -23.0 dBm)",1,9,3,8640,123.4,1.05,1166,9806,91
-CTO-3076,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",124,192,64.7,"Maturação (45% - 74.9%)",-21.28,"Nominal (>= -23.0 dBm)",0,10,3,8640,126.02,1.23,2306,10946,71
-CTO-3077,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",148,256,57.7,"Maturação (45% - 74.9%)",-26.81,"Degradado (-23.1 a -27.0 dBm)",1,18,5,14400,159.51,2.13,6034,20434,55
-CTO-3078,"Rio & Baixada (RJ)","FWA 5G","Fibra 600 Mbps",97,128,75.5,"Alta Densidade (>= 75%)",-26.27,"Degradado (-23.1 a -27.0 dBm)",0,19,5,14400,120.94,2.72,3829,18229,52
-CTO-3079,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",196,256,76.7,"Alta Densidade (>= 75%)",-20.65,"Nominal (>= -23.0 dBm)",0,22,6,17280,119.19,1.1,3084,20364,74
-CTO-3080,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",73,192,37.9,"Ociosa (< 45%)",-21.27,"Nominal (>= -23.0 dBm)",1,10,3,8640,150.19,1.41,1855,10495,83
-CTO-3081,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",147,256,57.3,"Maturação (45% - 74.9%)",-27.94,"Crítico (< -27.0 dBm)",0,47,21,60480,115.61,5.29,10788,71268,27
-CTO-3082,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",210,256,82.1,"Alta Densidade (>= 75%)",-21.34,"Nominal (>= -23.0 dBm)",1,12,3,8640,145.5,0.79,2897,11537,77
-CTO-3083,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",79,256,30.8,"Ociosa (< 45%)",-22.52,"Nominal (>= -23.0 dBm)",0,6,2,5760,121.64,1.58,1822,7582,77
-CTO-3084,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",146,256,57.2,"Maturação (45% - 74.9%)",-30.03,"Crítico (< -27.0 dBm)",0,45,20,57600,99.51,5.09,8874,66474,29
-CTO-3085,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",122,192,63.8,"Maturação (45% - 74.9%)",-28.14,"Crítico (< -27.0 dBm)",0,43,19,54720,116.54,4.48,7644,62364,37
-CTO-3086,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",97,192,50.7,"Maturação (45% - 74.9%)",-29.2,"Crítico (< -27.0 dBm)",1,20,9,25920,139.46,3.27,5308,31228,35
-CTO-3087,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",129,192,67.4,"Maturação (45% - 74.9%)",-27.3,"Crítico (< -27.0 dBm)",0,37,16,46080,107.33,5.09,8457,54537,25
-CTO-3088,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",208,256,81.3,"Alta Densidade (>= 75%)",-28.71,"Crítico (< -27.0 dBm)",0,62,27,77760,136.4,5.29,18010,95770,28
-CTO-3089,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",174,256,67.8,"Maturação (45% - 74.9%)",-20.99,"Nominal (>= -23.0 dBm)",1,7,2,5760,150.09,1.09,3416,9176,80
-CTO-3090,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",143,256,55.9,"Maturação (45% - 74.9%)",-21.31,"Nominal (>= -23.0 dBm)",1,11,3,8640,163.87,0.87,2446,11086,86
-CTO-3091,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 600 Mbps",101,192,52.7,"Maturação (45% - 74.9%)",-20.11,"Nominal (>= -23.0 dBm)",0,10,3,8640,123.61,1.08,1618,10258,85
-CTO-3092,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",63,256,24.6,"Ociosa (< 45%)",-26.46,"Degradado (-23.1 a -27.0 dBm)",0,16,4,11520,126.67,2.91,2787,14307,59
-CTO-3093,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",61,192,31.9,"Ociosa (< 45%)",-18.91,"Nominal (>= -23.0 dBm)",1,7,2,5760,138.7,1.06,1076,6836,85
-CTO-3094,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",134,256,52.3,"Maturação (45% - 74.9%)",-19.8,"Nominal (>= -23.0 dBm)",0,13,4,11520,121.36,1.33,2595,14115,84
-CTO-3095,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 300 Mbps",92,192,47.7,"Maturação (45% - 74.9%)",-21.67,"Nominal (>= -23.0 dBm)",1,11,3,8640,109.42,0.95,1148,9788,86
-CTO-3096,"Sul Integrado (PR/SC)","FWA 5G","Fibra 300 Mbps",99,128,77.2,"Alta Densidade (>= 75%)",-20.76,"Nominal (>= -23.0 dBm)",0,13,4,11520,106.66,1.13,1432,12952,75
-CTO-3097,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",160,192,83.1,"Alta Densidade (>= 75%)",-21.61,"Nominal (>= -23.0 dBm)",0,12,3,8640,126.4,1.37,3325,11965,83
-CTO-3098,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",96,192,50.2,"Maturação (45% - 74.9%)",-19.45,"Nominal (>= -23.0 dBm)",0,13,4,11520,82.19,1.47,1392,12912,72
-CTO-3099,"Rio & Baixada (RJ)","FWA 5G","Fibra 300 Mbps",42,128,32.6,"Ociosa (< 45%)",-25.01,"Degradado (-23.1 a -27.0 dBm)",0,15,4,11520,100.05,2.98,1503,13023,53
-CTO-3100,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",118,192,61.4,"Maturação (45% - 74.9%)",-20.16,"Nominal (>= -23.0 dBm)",0,14,4,11520,115.39,1.39,2271,13791,74
-CTO-3101,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",220,256,85.9,"Alta Densidade (>= 75%)",-22.12,"Nominal (>= -23.0 dBm)",1,9,3,8640,158.56,1.11,4646,13286,89
-CTO-3102,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",122,256,47.7,"Maturação (45% - 74.9%)",-22.22,"Nominal (>= -23.0 dBm)",0,13,4,11520,104.9,1.26,1935,13455,78
-CTO-3103,"Grande São Paulo (SP)","FWA 5G","Fibra 600 Mbps",65,128,50.5,"Maturação (45% - 74.9%)",-28.27,"Crítico (< -27.0 dBm)",0,21,9,25920,130.11,4.98,5054,30974,32
-CTO-3104,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",162,256,63.3,"Maturação (45% - 74.9%)",-20.46,"Nominal (>= -23.0 dBm)",1,11,3,8640,148.3,1.07,3085,11725,86
-CTO-3105,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",188,256,73.4,"Maturação (45% - 74.9%)",-20.55,"Nominal (>= -23.0 dBm)",0,17,5,14400,123.54,1.28,3567,17967,83
-CTO-3106,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",171,192,89.1,"Alta Densidade (>= 75%)",-21.27,"Nominal (>= -23.0 dBm)",1,10,3,8640,167.26,0.88,3020,11660,81
-CTO-3107,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 300 Mbps",83,256,32.5,"Ociosa (< 45%)",-22.32,"Nominal (>= -23.0 dBm)",0,9,3,8640,87.77,1.31,1145,9785,74
-CTO-3108,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",216,256,84.2,"Alta Densidade (>= 75%)",-25.72,"Degradado (-23.1 a -27.0 dBm)",1,25,7,20160,145.8,1.83,6916,27076,63
-CTO-3109,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",172,192,89.8,"Alta Densidade (>= 75%)",-24.2,"Degradado (-23.1 a -27.0 dBm)",0,31,9,25920,109.83,2.65,6007,31927,49
-CTO-3110,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",189,256,73.7,"Maturação (45% - 74.9%)",-19.66,"Nominal (>= -23.0 dBm)",1,11,3,8640,151.45,1.09,3744,12384,88
-CTO-3111,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 600 Mbps",185,256,72.1,"Maturação (45% - 74.9%)",-19.19,"Nominal (>= -23.0 dBm)",1,12,3,8640,129.32,1.18,3388,12028,88
-CTO-3112,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",100,256,39.1,"Ociosa (< 45%)",-24.58,"Degradado (-23.1 a -27.0 dBm)",0,22,6,17280,102.33,3.26,4003,21283,59
-CTO-3113,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",81,192,42.3,"Ociosa (< 45%)",-23.38,"Degradado (-23.1 a -27.0 dBm)",1,8,2,5760,153.56,2.34,3493,9253,63
-CTO-3114,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",126,192,65.5,"Maturação (45% - 74.9%)",-28.89,"Crítico (< -27.0 dBm)",0,38,17,48960,96.25,4.58,6665,55625,27
-CTO-3115,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",87,256,33.9,"Ociosa (< 45%)",-19.6,"Nominal (>= -23.0 dBm)",0,12,3,8640,105.93,1.39,1537,10177,81
-CTO-3116,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",119,192,61.8,"Maturação (45% - 74.9%)",-21.57,"Nominal (>= -23.0 dBm)",0,9,3,8640,123.37,1.54,2713,11353,79
-CTO-3117,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",127,256,49.8,"Maturação (45% - 74.9%)",-22.02,"Nominal (>= -23.0 dBm)",0,11,3,8640,98.98,1.09,1644,10284,74
-CTO-3118,"Grande São Paulo (SP)","FWA 5G","Fibra 600 Mbps",30,128,23.2,"Ociosa (< 45%)",-22.72,"Nominal (>= -23.0 dBm)",0,7,2,5760,130.22,1.29,605,6365,82
-CTO-3119,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",125,256,48.7,"Maturação (45% - 74.9%)",-25.97,"Degradado (-23.1 a -27.0 dBm)",0,25,7,20160,118.24,3.04,5392,25552,60
-CTO-3120,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",81,256,31.7,"Ociosa (< 45%)",-23.4,"Degradado (-23.1 a -27.0 dBm)",1,14,4,11520,151.15,2.1,3085,14605,67
-CTO-3121,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",63,256,24.6,"Ociosa (< 45%)",-25.89,"Degradado (-23.1 a -27.0 dBm)",0,14,4,11520,110.87,3.35,2808,14328,49
-CTO-3122,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",155,256,60.7,"Maturação (45% - 74.9%)",-24.96,"Degradado (-23.1 a -27.0 dBm)",0,31,9,25920,104.87,2.6,5072,30992,47
-CTO-3123,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",182,256,70.9,"Maturação (45% - 74.9%)",-19.79,"Nominal (>= -23.0 dBm)",0,13,4,11520,92.38,1.2,2421,13941,79
-CTO-3124,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 300 Mbps",126,256,49.4,"Maturação (45% - 74.9%)",-21.57,"Nominal (>= -23.0 dBm)",0,13,4,11520,108.83,1.34,2205,13725,83
-CTO-3125,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",67,256,26,"Ociosa (< 45%)",-20.96,"Nominal (>= -23.0 dBm)",0,9,3,8640,108.65,1.47,1284,9924,74
-CTO-3126,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 600 Mbps",216,256,84.2,"Alta Densidade (>= 75%)",-19.24,"Nominal (>= -23.0 dBm)",1,9,3,8640,127.38,0.84,2773,11413,76
-CTO-3127,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",49,192,25.5,"Ociosa (< 45%)",-25.88,"Degradado (-23.1 a -27.0 dBm)",0,10,3,8640,93.37,3.4,1867,10507,53
-CTO-3128,"Minas Gerais (MG)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",129,256,50.3,"Maturação (45% - 74.9%)",-28.45,"Crítico (< -27.0 dBm)",1,19,8,23040,143.18,4.02,8910,31950,45
-CTO-3129,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 300 Mbps",202,256,79.1,"Alta Densidade (>= 75%)",-22.76,"Nominal (>= -23.0 dBm)",1,15,4,11520,102.2,0.77,1908,13428,89
-CTO-3130,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 300 Mbps",153,192,79.5,"Alta Densidade (>= 75%)",-20.61,"Nominal (>= -23.0 dBm)",0,16,4,11520,94.95,1.28,2231,13751,79
-CTO-3131,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 600 Mbps",169,192,88.1,"Alta Densidade (>= 75%)",-20.74,"Nominal (>= -23.0 dBm)",0,14,4,11520,128.99,1.09,2851,14371,82
-CTO-3132,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",126,192,65.4,"Maturação (45% - 74.9%)",-20.92,"Nominal (>= -23.0 dBm)",0,15,4,11520,106.13,1.27,2038,13558,75
-CTO-3133,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",151,256,59.1,"Maturação (45% - 74.9%)",-28.21,"Crítico (< -27.0 dBm)",0,46,20,57600,117.05,4.64,9841,67441,23
-CTO-3134,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",91,192,47.6,"Maturação (45% - 74.9%)",-20.9,"Nominal (>= -23.0 dBm)",0,10,3,8640,89.43,1.1,1074,9714,73
-CTO-3135,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",227,256,88.8,"Alta Densidade (>= 75%)",-29.36,"Crítico (< -27.0 dBm)",0,67,29,83520,118.87,5.24,16967,100487,27
-CTO-3136,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",140,256,54.5,"Maturação (45% - 74.9%)",-21.35,"Nominal (>= -23.0 dBm)",1,12,3,8640,159.32,0.85,2275,10915,77
-CTO-3137,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",73,192,37.8,"Ociosa (< 45%)",-19.89,"Nominal (>= -23.0 dBm)",1,8,2,5760,154.72,1.22,1654,7414,84
-CTO-3138,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",86,256,33.5,"Ociosa (< 45%)",-21.67,"Nominal (>= -23.0 dBm)",1,9,3,8640,143.58,1.07,1585,10225,77
-CTO-3139,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",164,192,85.3,"Alta Densidade (>= 75%)",-26.3,"Degradado (-23.1 a -27.0 dBm)",0,30,8,23040,104.34,3.03,6222,29262,54
-CTO-3140,"Rio & Baixada (RJ)","FWA 5G","Fibra 1 Gbps + Wi-Fi 6",76,128,59.1,"Maturação (45% - 74.9%)",-24.68,"Degradado (-23.1 a -27.0 dBm)",1,14,4,11520,151.22,2.17,2993,14513,64
-CTO-3141,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",132,256,51.7,"Maturação (45% - 74.9%)",-25.11,"Degradado (-23.1 a -27.0 dBm)",0,24,7,20160,112.7,2.45,4374,24534,56
-CTO-3142,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",88,192,46,"Maturação (45% - 74.9%)",-25.45,"Degradado (-23.1 a -27.0 dBm)",0,16,4,11520,110.8,2.97,3475,14995,57
-CTO-3143,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",134,256,52.5,"Maturação (45% - 74.9%)",-20.35,"Nominal (>= -23.0 dBm)",1,10,3,8640,114.34,0.83,1526,10166,88
-CTO-3144,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",157,256,61.3,"Maturação (45% - 74.9%)",-25.95,"Degradado (-23.1 a -27.0 dBm)",0,32,9,25920,104.1,2.4,4707,30627,60
-CTO-3145,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",148,192,77.3,"Alta Densidade (>= 75%)",-25.69,"Degradado (-23.1 a -27.0 dBm)",0,25,7,20160,87.84,2.75,4290,24450,55
-CTO-3146,"Minas Gerais (MG)","FWA 5G","Fibra 600 Mbps",77,128,60,"Maturação (45% - 74.9%)",-19.36,"Nominal (>= -23.0 dBm)",0,6,2,5760,119.06,1.16,1276,7036,82
-CTO-3147,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",142,192,73.9,"Maturação (45% - 74.9%)",-21.82,"Nominal (>= -23.0 dBm)",0,12,3,8640,98.63,1.4,2353,10993,74
-CTO-3148,"Minas Gerais (MG)","FWA 5G","Fibra 300 Mbps",113,128,87.9,"Alta Densidade (>= 75%)",-25.85,"Degradado (-23.1 a -27.0 dBm)",0,24,7,20160,101.81,2.38,3286,23446,56
-CTO-3149,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",181,256,70.8,"Maturação (45% - 74.9%)",-20.36,"Nominal (>= -23.0 dBm)",0,13,4,11520,109.06,1.53,3624,15144,72
-CTO-3150,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",204,256,79.7,"Alta Densidade (>= 75%)",-30.15,"Crítico (< -27.0 dBm)",0,64,28,80640,127.31,4.9,15271,95911,29
-CTO-3151,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",218,256,85,"Alta Densidade (>= 75%)",-26.17,"Degradado (-23.1 a -27.0 dBm)",0,43,12,34560,99.44,2.57,6685,41245,47
-CTO-3152,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",136,192,70.8,"Maturação (45% - 74.9%)",-24.82,"Degradado (-23.1 a -27.0 dBm)",1,16,4,11520,162.29,2,5297,16817,59
-CTO-3153,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",133,192,69.2,"Maturação (45% - 74.9%)",-25.99,"Degradado (-23.1 a -27.0 dBm)",0,29,8,23040,96.87,2.73,4221,27261,52
-CTO-3154,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",60,256,23.3,"Ociosa (< 45%)",-26.31,"Degradado (-23.1 a -27.0 dBm)",0,13,4,11520,133.6,3.11,2992,14512,50
-CTO-3155,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",146,192,75.9,"Alta Densidade (>= 75%)",-19.58,"Nominal (>= -23.0 dBm)",1,13,4,11520,159.06,1.05,2926,14446,85
-CTO-3156,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",172,256,67.3,"Maturação (45% - 74.9%)",-27.86,"Crítico (< -27.0 dBm)",0,53,23,66240,112.98,4.9,11426,77666,27
-CTO-3157,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 300 Mbps",80,192,41.9,"Ociosa (< 45%)",-20,"Nominal (>= -23.0 dBm)",0,12,3,8640,109.01,1.45,1517,10157,69
-CTO-3158,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",160,256,62.5,"Maturação (45% - 74.9%)",-19.88,"Nominal (>= -23.0 dBm)",0,15,4,11520,80.11,1.12,1723,13243,77
-CTO-3159,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",102,256,39.9,"Ociosa (< 45%)",-22.44,"Nominal (>= -23.0 dBm)",0,9,3,8640,124.07,1.62,2460,11100,80
-CTO-3160,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",65,192,34,"Ociosa (< 45%)",-22.63,"Nominal (>= -23.0 dBm)",0,9,3,8640,96.22,1.69,1268,9908,74
-CTO-3161,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",141,256,55.2,"Maturação (45% - 74.9%)",-21.95,"Nominal (>= -23.0 dBm)",0,11,3,8640,104.73,1.24,2197,10837,84
-CTO-3162,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",156,256,61.1,"Maturação (45% - 74.9%)",-21.28,"Nominal (>= -23.0 dBm)",0,13,4,11520,123.73,1.28,2965,14485,85
-CTO-3163,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",101,192,52.7,"Maturação (45% - 74.9%)",-21.59,"Nominal (>= -23.0 dBm)",1,10,3,8640,147.5,0.96,1716,10356,92
-CTO-3164,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 300 Mbps",135,256,52.6,"Maturação (45% - 74.9%)",-22.58,"Nominal (>= -23.0 dBm)",0,11,3,8640,109.42,1.31,2322,10962,77
-CTO-3165,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",130,192,67.9,"Maturação (45% - 74.9%)",-19.66,"Nominal (>= -23.0 dBm)",0,13,4,11520,112.02,1.37,2394,13914,82
-CTO-3166,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",156,256,60.9,"Maturação (45% - 74.9%)",-19.82,"Nominal (>= -23.0 dBm)",0,13,4,11520,107.47,1.59,3199,14719,82
-CTO-3167,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",138,256,54,"Maturação (45% - 74.9%)",-23.31,"Degradado (-23.1 a -27.0 dBm)",0,28,8,23040,136.74,3.18,7201,30241,54
-CTO-3168,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",110,192,57.3,"Maturação (45% - 74.9%)",-29.81,"Crítico (< -27.0 dBm)",0,35,15,43200,112.34,5.58,8275,51475,34
-CTO-3169,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",162,192,84.2,"Alta Densidade (>= 75%)",-20.78,"Nominal (>= -23.0 dBm)",1,10,3,8640,154.94,0.94,2831,11471,83
-CTO-3170,"Grande São Paulo (SP)","FWA 5G","Fibra 600 Mbps",106,128,83.2,"Alta Densidade (>= 75%)",-25.15,"Degradado (-23.1 a -27.0 dBm)",0,22,6,17280,135.75,2.79,4818,22098,58
-CTO-3171,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",59,256,22.9,"Ociosa (< 45%)",-20.49,"Nominal (>= -23.0 dBm)",1,8,2,5760,151.8,1.16,1247,7007,79
-CTO-3172,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",80,192,41.9,"Ociosa (< 45%)",-20.99,"Nominal (>= -23.0 dBm)",1,4,1,2880,154.15,1.29,1909,4789,86
-CTO-3173,"Minas Gerais (MG)","FWA 5G","Fibra 300 Mbps",30,128,23.6,"Ociosa (< 45%)",-24.08,"Degradado (-23.1 a -27.0 dBm)",0,12,3,8640,96.5,3.31,1150,9790,55
-CTO-3174,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 300 Mbps",124,256,48.4,"Maturação (45% - 74.9%)",-22.54,"Nominal (>= -23.0 dBm)",0,11,3,8640,98.64,1.59,2334,10974,81
-CTO-3175,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",146,192,76.3,"Alta Densidade (>= 75%)",-20.44,"Nominal (>= -23.0 dBm)",0,18,5,14400,102.07,1.44,2575,16975,72
-CTO-3176,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",155,256,60.4,"Maturação (45% - 74.9%)",-25.01,"Degradado (-23.1 a -27.0 dBm)",0,27,8,23040,118.9,2.4,5308,28348,48
-CTO-3177,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 600 Mbps",146,192,75.8,"Alta Densidade (>= 75%)",-21.85,"Nominal (>= -23.0 dBm)",0,17,5,14400,125.66,1.51,3324,17724,73
-CTO-3178,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",107,256,41.9,"Ociosa (< 45%)",-19.35,"Nominal (>= -23.0 dBm)",1,8,2,5760,134.09,1.17,2014,7774,84
-CTO-3179,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",222,256,86.9,"Alta Densidade (>= 75%)",-19.62,"Nominal (>= -23.0 dBm)",0,22,6,17280,107.63,1.55,4444,21724,81
-CTO-3180,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",106,256,41.4,"Ociosa (< 45%)",-23,"Nominal (>= -23.0 dBm)",1,5,1,2880,142.25,1.02,1846,4726,85
-CTO-3181,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",107,192,55.7,"Maturação (45% - 74.9%)",-23.75,"Degradado (-23.1 a -27.0 dBm)",0,21,6,17280,106.03,2.37,3227,20507,56
-CTO-3182,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",178,256,69.6,"Maturação (45% - 74.9%)",-24.53,"Degradado (-23.1 a -27.0 dBm)",0,34,10,28800,114.17,2.64,6438,35238,58
-CTO-3183,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",91,256,35.5,"Ociosa (< 45%)",-22.39,"Nominal (>= -23.0 dBm)",0,14,4,11520,108.54,1.36,1612,13132,82
-CTO-3184,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",89,192,46.2,"Maturação (45% - 74.9%)",-26.35,"Degradado (-23.1 a -27.0 dBm)",0,22,6,17280,106,2.76,3125,20405,47
-CTO-3185,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",88,256,34.2,"Ociosa (< 45%)",-20.6,"Nominal (>= -23.0 dBm)",1,9,3,8640,157.56,1.37,2279,10919,92
-CTO-3186,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",146,192,76.1,"Alta Densidade (>= 75%)",-21.43,"Nominal (>= -23.0 dBm)",1,9,3,8640,144.6,1.01,2559,11199,92
-CTO-3187,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",219,256,85.5,"Alta Densidade (>= 75%)",-29.34,"Crítico (< -27.0 dBm)",0,68,30,86400,94.37,5.25,13020,99420,30
-CTO-3188,"Grande São Paulo (SP)","FWA 5G","Fibra 600 Mbps",42,128,33.1,"Ociosa (< 45%)",-25.37,"Degradado (-23.1 a -27.0 dBm)",0,10,3,8640,139.45,2.85,2003,10643,59
-CTO-3189,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 600 Mbps",61,256,23.8,"Ociosa (< 45%)",-20.57,"Nominal (>= -23.0 dBm)",0,10,3,8640,103.25,1.3,983,9623,75
-CTO-3190,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",193,256,75.2,"Alta Densidade (>= 75%)",-21.58,"Nominal (>= -23.0 dBm)",1,8,2,5760,151.87,1.14,4010,9770,92
-CTO-3191,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",140,192,73,"Maturação (45% - 74.9%)",-20.43,"Nominal (>= -23.0 dBm)",0,14,4,11520,99.56,1.58,2643,14163,75
-CTO-3192,"Nordeste Litoral (BA/PE)","FWA 5G","Fibra 600 Mbps",50,128,38.9,"Ociosa (< 45%)",-20.88,"Nominal (>= -23.0 dBm)",0,8,2,5760,113.8,1.7,1161,6921,69
-CTO-3193,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",135,192,70.5,"Maturação (45% - 74.9%)",-21.06,"Nominal (>= -23.0 dBm)",1,7,2,5760,105.97,0.81,1391,7151,92
-CTO-3194,"Minas Gerais (MG)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",59,192,30.9,"Ociosa (< 45%)",-20.37,"Nominal (>= -23.0 dBm)",1,6,2,5760,153.92,1.18,1286,7046,77
-CTO-3195,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",54,192,28.2,"Ociosa (< 45%)",-29.86,"Crítico (< -27.0 dBm)",1,9,4,11520,123.88,4.3,3452,14972,35
-CTO-3196,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",144,256,56.3,"Maturação (45% - 74.9%)",-19.09,"Nominal (>= -23.0 dBm)",1,11,3,8640,155.58,1.16,3119,11759,83
-CTO-3197,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",141,192,73.4,"Maturação (45% - 74.9%)",-29.64,"Crítico (< -27.0 dBm)",1,21,9,25920,164.03,4.03,11185,37105,31
-CTO-3198,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",106,256,41.5,"Ociosa (< 45%)",-21.3,"Nominal (>= -23.0 dBm)",0,12,3,8640,91.4,1.36,1581,10221,77
-CTO-3199,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",97,192,50.7,"Maturação (45% - 74.9%)",-19.59,"Nominal (>= -23.0 dBm)",1,6,2,5760,169.61,0.81,1599,7359,86
-CTO-3200,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",107,192,55.9,"Maturação (45% - 74.9%)",-24.96,"Degradado (-23.1 a -27.0 dBm)",1,14,4,11520,143.09,1.86,3417,14937,66
-CTO-3201,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 600 Mbps",208,256,81.3,"Alta Densidade (>= 75%)",-20.39,"Nominal (>= -23.0 dBm)",0,23,6,17280,131.59,1.08,3547,20827,74
-CTO-3202,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",105,192,54.8,"Maturação (45% - 74.9%)",-20.24,"Nominal (>= -23.0 dBm)",0,10,3,8640,118.18,1.32,1966,10606,84
-CTO-3203,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",90,256,35.3,"Ociosa (< 45%)",-29.82,"Crítico (< -27.0 dBm)",0,28,12,34560,105.95,4.5,5149,39709,36
-CTO-3204,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 600 Mbps",125,192,64.9,"Maturação (45% - 74.9%)",-19.43,"Nominal (>= -23.0 dBm)",0,16,4,11520,128.93,1.56,3017,14537,83
-CTO-3205,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",131,256,51.1,"Maturação (45% - 74.9%)",-26.53,"Degradado (-23.1 a -27.0 dBm)",0,27,8,23040,112.76,2.37,4201,27241,57
-CTO-3206,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",170,256,66.4,"Maturação (45% - 74.9%)",-19.75,"Nominal (>= -23.0 dBm)",0,14,4,11520,92.5,1.53,2887,14407,79
-CTO-3207,"Rio & Baixada (RJ)","FWA 5G","Fibra 1 Gbps + Wi-Fi 6",63,128,49,"Maturação (45% - 74.9%)",-24.95,"Degradado (-23.1 a -27.0 dBm)",1,12,3,8640,151.12,2.04,2331,10971,54
-CTO-3208,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",207,256,81,"Alta Densidade (>= 75%)",-21.25,"Nominal (>= -23.0 dBm)",0,21,6,17280,107.87,1.09,2921,20201,82
-CTO-3209,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",181,256,70.7,"Maturação (45% - 74.9%)",-26.37,"Degradado (-23.1 a -27.0 dBm)",1,18,5,14400,99.72,1.94,4202,18602,65
-CTO-3210,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",147,256,57.4,"Maturação (45% - 74.9%)",-23.73,"Degradado (-23.1 a -27.0 dBm)",1,20,6,17280,157.82,2.26,6292,23572,58
-CTO-3211,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 300 Mbps",220,256,86,"Alta Densidade (>= 75%)",-21.92,"Nominal (>= -23.0 dBm)",0,19,5,14400,101.44,1.33,3562,17962,74
-CTO-3212,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",185,256,72.2,"Maturação (45% - 74.9%)",-20.18,"Nominal (>= -23.0 dBm)",0,18,5,14400,105.8,1.42,3335,17735,80
-CTO-3213,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",99,256,38.5,"Ociosa (< 45%)",-21.89,"Nominal (>= -23.0 dBm)",1,6,2,5760,142.45,1.12,1895,7655,77
-CTO-3214,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",123,256,47.9,"Maturação (45% - 74.9%)",-27.52,"Crítico (< -27.0 dBm)",0,36,16,46080,135.6,4.85,9707,55787,36
-CTO-3215,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",176,256,68.8,"Maturação (45% - 74.9%)",-20.04,"Nominal (>= -23.0 dBm)",0,13,4,11520,100.64,1.52,3231,14751,79
-CTO-3216,"Rio & Baixada (RJ)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",169,192,87.8,"Alta Densidade (>= 75%)",-24.76,"Degradado (-23.1 a -27.0 dBm)",1,20,6,17280,149.25,2.36,7143,24423,57
-CTO-3217,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",120,256,46.9,"Maturação (45% - 74.9%)",-20.98,"Nominal (>= -23.0 dBm)",0,16,4,11520,92.94,1.27,1700,13220,76
-CTO-3218,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",91,256,35.5,"Ociosa (< 45%)",-24.3,"Degradado (-23.1 a -27.0 dBm)",0,17,5,14400,107.63,3.14,3691,18091,49
-CTO-3219,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 600 Mbps",175,256,68.5,"Maturação (45% - 74.9%)",-19.25,"Nominal (>= -23.0 dBm)",1,14,4,11520,125.73,1.04,2746,14266,76
-CTO-3220,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",124,192,64.8,"Maturação (45% - 74.9%)",-21.33,"Nominal (>= -23.0 dBm)",1,11,3,8640,156.43,1.1,2560,11200,87
-CTO-3221,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",116,192,60.3,"Maturação (45% - 74.9%)",-29.19,"Crítico (< -27.0 dBm)",0,33,15,43200,93.83,5.03,6570,49770,30
-CTO-3222,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",167,192,86.9,"Alta Densidade (>= 75%)",-28.07,"Crítico (< -27.0 dBm)",0,53,23,66240,122.8,5.47,13461,79701,30
-CTO-3223,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",148,256,57.7,"Maturação (45% - 74.9%)",-22.33,"Nominal (>= -23.0 dBm)",0,12,3,8640,103.94,1.42,2621,11261,80
-CTO-3224,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",166,256,64.7,"Maturação (45% - 74.9%)",-20.8,"Nominal (>= -23.0 dBm)",0,17,5,14400,98.21,1.18,2308,16708,77
-CTO-3225,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",58,192,30,"Ociosa (< 45%)",-22.97,"Nominal (>= -23.0 dBm)",1,8,2,5760,141.35,1.29,1269,7029,85
-CTO-3226,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",175,256,68.4,"Maturação (45% - 74.9%)",-24.74,"Degradado (-23.1 a -27.0 dBm)",1,17,5,14400,111.98,2.14,5032,19432,57
-CTO-3227,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",73,192,38,"Ociosa (< 45%)",-30,"Crítico (< -27.0 dBm)",0,26,11,31680,103.35,5.56,5034,36714,25
-CTO-3228,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",106,256,41.6,"Ociosa (< 45%)",-21.91,"Nominal (>= -23.0 dBm)",0,14,4,11520,110.71,1.35,1901,13421,73
-CTO-3229,"Rio & Baixada (RJ)","FWA 5G","Fibra 300 Mbps",49,128,38.4,"Ociosa (< 45%)",-21.62,"Nominal (>= -23.0 dBm)",1,8,2,5760,101.41,1.28,763,6523,78
-CTO-3230,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 600 Mbps",85,256,33.1,"Ociosa (< 45%)",-21.83,"Nominal (>= -23.0 dBm)",0,7,2,5760,123.92,1.54,1947,7707,71
-CTO-3231,"Rio & Baixada (RJ)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",227,256,88.6,"Alta Densidade (>= 75%)",-22.52,"Nominal (>= -23.0 dBm)",1,10,3,8640,156.11,0.81,3444,12084,92
-CTO-3232,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",173,192,89.9,"Alta Densidade (>= 75%)",-19.83,"Nominal (>= -23.0 dBm)",0,16,4,11520,102.34,1.23,2613,14133,73
-CTO-3233,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",172,256,67.1,"Maturação (45% - 74.9%)",-23.28,"Degradado (-23.1 a -27.0 dBm)",1,18,5,14400,156.02,2.35,7568,21968,62
-CTO-3234,"Minas Gerais (MG)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",180,256,70.5,"Maturação (45% - 74.9%)",-25.19,"Degradado (-23.1 a -27.0 dBm)",1,23,6,17280,141.9,1.83,5609,22889,54
-CTO-3235,"Minas Gerais (MG)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",212,256,83,"Alta Densidade (>= 75%)",-26.61,"Degradado (-23.1 a -27.0 dBm)",1,19,5,14400,147.74,2.13,8006,22406,62
-CTO-3236,"Rio & Baixada (RJ)","FWA 5G","Fibra 300 Mbps",43,128,33.5,"Ociosa (< 45%)",-20.26,"Nominal (>= -23.0 dBm)",0,9,3,8640,105.55,1.32,719,9359,84
-CTO-3237,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",120,192,62.4,"Maturação (45% - 74.9%)",-19.38,"Nominal (>= -23.0 dBm)",1,12,3,8640,163.16,1.08,2537,11177,85
-CTO-3238,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",224,256,87.4,"Alta Densidade (>= 75%)",-20.74,"Nominal (>= -23.0 dBm)",1,15,4,11520,146.88,0.88,3474,14994,91
-CTO-3239,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",140,256,54.7,"Maturação (45% - 74.9%)",-28.39,"Crítico (< -27.0 dBm)",1,24,11,31680,126.63,3.19,6786,38466,39
-CTO-3240,"Sul Integrado (PR/SC)","FWA 5G","Fibra 300 Mbps",93,128,72.7,"Maturação (45% - 74.9%)",-21.96,"Nominal (>= -23.0 dBm)",0,11,3,8640,106.39,1.33,1579,10219,71
-CTO-3241,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",185,256,72.3,"Maturação (45% - 74.9%)",-21.83,"Nominal (>= -23.0 dBm)",1,11,3,8640,93.78,1.08,2248,10888,92
-CTO-3242,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",160,256,62.5,"Maturação (45% - 74.9%)",-20.8,"Nominal (>= -23.0 dBm)",0,15,4,11520,126.67,1.27,3089,14609,74
-CTO-3243,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",113,192,59,"Maturação (45% - 74.9%)",-20.35,"Nominal (>= -23.0 dBm)",1,9,3,8640,158.01,0.98,2100,10740,83
-CTO-3244,"Nordeste Litoral (BA/PE)","FWA 5G","Fibra 300 Mbps",54,128,42,"Ociosa (< 45%)",-24.55,"Degradado (-23.1 a -27.0 dBm)",0,12,3,8640,93.59,3.35,2032,10672,49
-CTO-3245,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",120,192,62.6,"Maturação (45% - 74.9%)",-20.09,"Nominal (>= -23.0 dBm)",1,10,3,8640,159.66,0.81,1862,10502,84
-CTO-3246,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",172,192,89.4,"Alta Densidade (>= 75%)",-24.17,"Degradado (-23.1 a -27.0 dBm)",0,34,10,28800,94.36,3.14,6115,34915,47
-CTO-3247,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",124,192,64.8,"Maturação (45% - 74.9%)",-27.95,"Crítico (< -27.0 dBm)",1,19,8,23040,139.89,3.88,8076,31116,35
-CTO-3248,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",119,192,61.9,"Maturação (45% - 74.9%)",-29.1,"Crítico (< -27.0 dBm)",0,36,16,46080,101.18,4.64,6704,52784,26
-CTO-3249,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",183,256,71.6,"Maturação (45% - 74.9%)",-25.88,"Degradado (-23.1 a -27.0 dBm)",0,32,9,25920,124.54,2.8,7658,33578,50
-CTO-3250,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",124,192,64.8,"Maturação (45% - 74.9%)",-22.83,"Nominal (>= -23.0 dBm)",1,6,2,5760,146.5,0.95,2071,7831,76
-CTO-3251,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",121,192,63.1,"Maturação (45% - 74.9%)",-21.81,"Nominal (>= -23.0 dBm)",0,12,3,8640,127.75,1.53,2838,11478,68
-CTO-3252,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",148,192,77,"Alta Densidade (>= 75%)",-25.21,"Degradado (-23.1 a -27.0 dBm)",0,26,7,20160,125.32,2.8,6232,26392,52
-CTO-3253,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",75,192,39,"Ociosa (< 45%)",-29.82,"Crítico (< -27.0 dBm)",0,22,10,28800,81.03,4.45,3245,32045,28
-CTO-3254,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 300 Mbps",79,256,31,"Ociosa (< 45%)",-23.34,"Degradado (-23.1 a -27.0 dBm)",0,18,5,14400,94.08,2.8,2497,16897,46
-CTO-3255,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",94,192,49.1,"Maturação (45% - 74.9%)",-25.64,"Degradado (-23.1 a -27.0 dBm)",0,18,5,14400,136.46,2.47,3802,18202,52
-CTO-3256,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 300 Mbps",99,192,51.8,"Maturação (45% - 74.9%)",-20.41,"Nominal (>= -23.0 dBm)",1,9,3,8640,114.36,0.84,1141,9781,81
-CTO-3257,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 600 Mbps",139,192,72.3,"Maturação (45% - 74.9%)",-20.7,"Nominal (>= -23.0 dBm)",0,16,4,11520,112.98,1.55,2921,14441,83
-CTO-3258,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",79,192,41.1,"Ociosa (< 45%)",-19.52,"Nominal (>= -23.0 dBm)",1,6,2,5760,136.54,1.39,1799,7559,88
-CTO-3259,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",226,256,88.4,"Alta Densidade (>= 75%)",-29.59,"Crítico (< -27.0 dBm)",0,71,31,89280,92.21,4.57,11428,100708,26
-CTO-3260,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",225,256,87.7,"Alta Densidade (>= 75%)",-23.1,"Degradado (-23.1 a -27.0 dBm)",1,24,7,20160,156.85,2.11,8936,29096,56
-CTO-3261,"Sul Integrado (PR/SC)","FWA 5G","Fibra 1 Gbps + Wi-Fi 6",93,128,73,"Maturação (45% - 74.9%)",-21.18,"Nominal (>= -23.0 dBm)",1,4,1,2880,148.64,0.87,1443,4323,84
-CTO-3262,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",118,256,46.1,"Maturação (45% - 74.9%)",-21.85,"Nominal (>= -23.0 dBm)",0,16,4,11520,127.61,1.29,2331,13851,69
-CTO-3263,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",137,256,53.6,"Maturação (45% - 74.9%)",-21.99,"Nominal (>= -23.0 dBm)",0,17,5,14400,101.25,1.14,1898,16298,84
-CTO-3264,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",146,256,57.1,"Maturação (45% - 74.9%)",-27.9,"Crítico (< -27.0 dBm)",1,23,10,28800,169.39,3.83,11366,40166,40
-CTO-3265,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",104,192,54,"Maturação (45% - 74.9%)",-22.19,"Nominal (>= -23.0 dBm)",0,10,3,8640,128.14,1.38,2207,10847,84
-CTO-3266,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",210,256,82.1,"Alta Densidade (>= 75%)",-23.51,"Degradado (-23.1 a -27.0 dBm)",1,26,7,20160,157.79,1.99,7913,28073,54
-CTO-3267,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 300 Mbps",137,192,71.1,"Maturação (45% - 74.9%)",-18.66,"Nominal (>= -23.0 dBm)",0,16,4,11520,95.41,1.06,1663,13183,82
-CTO-3268,"Rio & Baixada (RJ)","FWA 5G","Fibra 600 Mbps",92,128,71.9,"Maturação (45% - 74.9%)",-26.73,"Degradado (-23.1 a -27.0 dBm)",0,19,5,14400,121.11,2.55,3409,17809,51
-CTO-3269,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",114,192,59.2,"Maturação (45% - 74.9%)",-22.16,"Nominal (>= -23.0 dBm)",1,10,3,8640,158.81,0.79,1716,10356,83
-CTO-3270,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",214,256,83.5,"Alta Densidade (>= 75%)",-27.78,"Crítico (< -27.0 dBm)",0,65,29,83520,131.58,4.97,16794,100314,31
-CTO-3271,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",111,192,57.9,"Maturação (45% - 74.9%)",-18.69,"Nominal (>= -23.0 dBm)",1,11,3,8640,160.24,0.86,1836,10476,79
-CTO-3272,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",50,192,25.8,"Ociosa (< 45%)",-26.35,"Degradado (-23.1 a -27.0 dBm)",0,10,3,8640,104.27,3.39,2121,10761,50
-CTO-3273,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",187,256,73,"Maturação (45% - 74.9%)",-20.33,"Nominal (>= -23.0 dBm)",0,19,5,14400,129.88,1.56,4547,18947,82
-CTO-3274,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",196,256,76.4,"Alta Densidade (>= 75%)",-27.22,"Crítico (< -27.0 dBm)",1,31,14,40320,167.19,3.98,15651,55971,31
-CTO-3275,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",169,256,66.2,"Maturação (45% - 74.9%)",-27.35,"Crítico (< -27.0 dBm)",0,55,24,69120,119.6,5.53,13413,82533,31
-CTO-3276,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",57,192,29.8,"Ociosa (< 45%)",-19.6,"Nominal (>= -23.0 dBm)",0,9,3,8640,135.58,1.8,1669,10309,81
-CTO-3277,"Minas Gerais (MG)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",70,256,27.2,"Ociosa (< 45%)",-25.03,"Degradado (-23.1 a -27.0 dBm)",1,13,4,11520,149.82,2.31,2907,14427,55
-CTO-3278,"Minas Gerais (MG)","FWA 5G","Fibra 600 Mbps",103,128,80.4,"Alta Densidade (>= 75%)",-29.97,"Crítico (< -27.0 dBm)",0,34,15,43200,113.45,5.21,7306,50506,25
-CTO-3279,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 600 Mbps",143,192,74.6,"Maturação (45% - 74.9%)",-21.07,"Nominal (>= -23.0 dBm)",1,11,3,8640,119.49,1.04,2132,10772,91
-CTO-3280,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",122,192,63.4,"Maturação (45% - 74.9%)",-22.05,"Nominal (>= -23.0 dBm)",0,17,5,14400,117.13,1.17,2006,16406,76
-CTO-3281,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",151,256,58.8,"Maturação (45% - 74.9%)",-20.98,"Nominal (>= -23.0 dBm)",1,7,2,5760,161.82,0.89,2610,8370,92
-CTO-3282,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 300 Mbps",156,256,61.1,"Maturação (45% - 74.9%)",-22.05,"Nominal (>= -23.0 dBm)",0,12,3,8640,112.54,1.16,2444,11084,85
-CTO-3283,"Sul Integrado (PR/SC)","FWA 5G","Fibra 1 Gbps + Wi-Fi 6",114,128,88.9,"Alta Densidade (>= 75%)",-25.16,"Degradado (-23.1 a -27.0 dBm)",1,11,3,8640,146.43,2.26,4527,13167,60
-CTO-3284,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",147,192,76.7,"Alta Densidade (>= 75%)",-26.5,"Degradado (-23.1 a -27.0 dBm)",0,30,8,23040,124.93,2.8,6171,29211,50
-CTO-3285,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",175,256,68.4,"Maturação (45% - 74.9%)",-29.43,"Crítico (< -27.0 dBm)",0,57,25,72000,117.1,4.87,11976,83976,22
-CTO-3286,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",147,192,76.4,"Alta Densidade (>= 75%)",-21.11,"Nominal (>= -23.0 dBm)",1,9,3,8640,164.68,0.79,2295,10935,82
-CTO-3287,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",158,256,61.8,"Maturação (45% - 74.9%)",-26.04,"Degradado (-23.1 a -27.0 dBm)",0,26,7,20160,114.96,2.75,5994,26154,47
-CTO-3288,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",140,192,72.9,"Maturação (45% - 74.9%)",-21.73,"Nominal (>= -23.0 dBm)",1,10,3,8640,116.31,0.91,1778,10418,88
-CTO-3289,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",121,192,62.8,"Maturação (45% - 74.9%)",-20.48,"Nominal (>= -23.0 dBm)",0,13,4,11520,123.24,1.28,2290,13810,80
-CTO-3290,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",162,192,84.4,"Alta Densidade (>= 75%)",-19.38,"Nominal (>= -23.0 dBm)",1,8,2,5760,166.11,0.8,2583,8343,80
-CTO-3291,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",113,192,58.7,"Maturação (45% - 74.9%)",-20.25,"Nominal (>= -23.0 dBm)",0,13,4,11520,111.47,1.07,1617,13137,75
-CTO-3292,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 600 Mbps",63,192,32.9,"Ociosa (< 45%)",-23.45,"Degradado (-23.1 a -27.0 dBm)",1,10,3,8640,120.47,2.12,1931,10571,54
-CTO-3293,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 600 Mbps",155,256,60.6,"Maturação (45% - 74.9%)",-23.61,"Degradado (-23.1 a -27.0 dBm)",0,29,8,23040,128.61,2.77,6626,29666,57
-CTO-3294,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",79,192,41.3,"Ociosa (< 45%)",-20.8,"Nominal (>= -23.0 dBm)",0,7,2,5760,81.42,1.39,1073,6833,83
-CTO-3295,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 300 Mbps",170,256,66.3,"Maturação (45% - 74.9%)",-23.45,"Degradado (-23.1 a -27.0 dBm)",0,33,9,25920,92.94,2.67,5062,30982,47
-CTO-3296,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",142,192,73.8,"Maturação (45% - 74.9%)",-22.23,"Nominal (>= -23.0 dBm)",0,12,3,8640,126.08,1.46,3137,11777,78
-CTO-3297,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",59,192,30.7,"Ociosa (< 45%)",-28.5,"Crítico (< -27.0 dBm)",1,10,4,11520,137.44,3.65,3552,15072,39
-CTO-3298,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",109,256,42.6,"Ociosa (< 45%)",-24.13,"Degradado (-23.1 a -27.0 dBm)",0,19,5,14400,115.7,2.79,4222,18622,47
-CTO-3299,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",138,192,71.8,"Maturação (45% - 74.9%)",-27.44,"Crítico (< -27.0 dBm)",0,41,18,51840,134.29,5.18,11520,63360,27
-CTO-3300,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",106,192,55.4,"Maturação (45% - 74.9%)",-21.73,"Nominal (>= -23.0 dBm)",0,13,4,11520,115.84,1.29,1901,13421,68
-CTO-3301,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",131,256,51.3,"Maturação (45% - 74.9%)",-27.23,"Crítico (< -27.0 dBm)",0,44,19,54720,127.37,5.13,10272,64992,26
-CTO-3302,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",109,192,56.8,"Maturação (45% - 74.9%)",-20.03,"Nominal (>= -23.0 dBm)",0,14,4,11520,126.19,1.11,1832,13352,75
-CTO-3303,"Nordeste Litoral (BA/PE)","FWA 5G","Fibra 1 Gbps + Wi-Fi 6",96,128,75.1,"Alta Densidade (>= 75%)",-23.56,"Degradado (-23.1 a -27.0 dBm)",1,13,4,11520,143.72,1.83,3030,14550,59
-CTO-3304,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",185,256,72.4,"Maturação (45% - 74.9%)",-21.27,"Nominal (>= -23.0 dBm)",1,11,3,8640,157.4,0.9,3145,11785,92
-CTO-3305,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",91,256,35.7,"Ociosa (< 45%)",-18.79,"Nominal (>= -23.0 dBm)",1,4,1,2880,145.61,1.34,2131,5011,88
-CTO-3306,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",130,192,67.5,"Maturação (45% - 74.9%)",-26.5,"Degradado (-23.1 a -27.0 dBm)",0,29,8,23040,113.01,2.9,5113,28153,55
-CTO-3307,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 600 Mbps",190,256,74.3,"Maturação (45% - 74.9%)",-19.21,"Nominal (>= -23.0 dBm)",1,11,3,8640,134.52,1.14,3496,12136,75
-CTO-3308,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",67,192,34.7,"Ociosa (< 45%)",-20.68,"Nominal (>= -23.0 dBm)",0,9,3,8640,83.8,1.66,1118,9758,82
-CTO-3309,"Nordeste Litoral (BA/PE)","FWA 5G","Fibra 600 Mbps",98,128,76.7,"Alta Densidade (>= 75%)",-21.81,"Nominal (>= -23.0 dBm)",0,12,3,8640,103.9,1.03,1259,9899,85
-CTO-3310,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",80,256,31.1,"Ociosa (< 45%)",-29.07,"Crítico (< -27.0 dBm)",1,14,6,17280,136.55,3.42,4483,21763,41
-CTO-3311,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",225,256,88,"Alta Densidade (>= 75%)",-22.57,"Nominal (>= -23.0 dBm)",0,22,6,17280,120.97,1.25,4083,21363,75
-CTO-3312,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",94,192,49.2,"Maturação (45% - 74.9%)",-23.24,"Degradado (-23.1 a -27.0 dBm)",1,13,4,11520,149.83,1.75,2958,14478,65
-CTO-3313,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",161,192,83.6,"Alta Densidade (>= 75%)",-24.02,"Degradado (-23.1 a -27.0 dBm)",0,28,8,23040,125.69,3.17,7698,30738,55
-CTO-3314,"Minas Gerais (MG)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",77,192,40,"Ociosa (< 45%)",-23.38,"Degradado (-23.1 a -27.0 dBm)",1,8,2,5760,152.94,2.17,3067,8827,58
-CTO-3315,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",89,256,34.8,"Ociosa (< 45%)",-24.12,"Degradado (-23.1 a -27.0 dBm)",0,22,6,17280,108.61,3.03,3515,20795,57
-CTO-3316,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",56,192,29.3,"Ociosa (< 45%)",-27.63,"Crítico (< -27.0 dBm)",1,11,5,14400,154.14,3.32,3439,17839,41
-CTO-3317,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",147,192,76.4,"Alta Densidade (>= 75%)",-30.18,"Crítico (< -27.0 dBm)",1,26,11,31680,132,3.93,9151,40831,31
-CTO-3318,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",114,192,59.3,"Maturação (45% - 74.9%)",-19.83,"Nominal (>= -23.0 dBm)",0,10,3,8640,131.38,1.59,2858,11498,79
-CTO-3319,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",140,192,72.9,"Maturação (45% - 74.9%)",-24.01,"Degradado (-23.1 a -27.0 dBm)",0,24,7,20160,123.9,2.45,5100,25260,57
-CTO-3320,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",161,256,62.7,"Maturação (45% - 74.9%)",-21.99,"Nominal (>= -23.0 dBm)",0,14,4,11520,104.4,1.07,2158,13678,79
-CTO-3321,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",75,256,29.2,"Ociosa (< 45%)",-26.61,"Degradado (-23.1 a -27.0 dBm)",0,13,4,11520,85.15,3.26,2498,14018,50
-CTO-3322,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",129,192,67.4,"Maturação (45% - 74.9%)",-19.28,"Nominal (>= -23.0 dBm)",1,7,2,5760,151.28,1.08,2529,8289,76
-CTO-3323,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",137,192,71.3,"Maturação (45% - 74.9%)",-23.57,"Degradado (-23.1 a -27.0 dBm)",1,18,5,14400,127.94,2.34,4922,19322,63
-CTO-3324,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",65,192,33.9,"Ociosa (< 45%)",-18.76,"Nominal (>= -23.0 dBm)",1,4,1,2880,143.09,1.05,1172,4052,92
-CTO-3325,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",180,256,70.2,"Maturação (45% - 74.9%)",-19.65,"Nominal (>= -23.0 dBm)",0,16,4,11520,104.53,1.43,3229,14749,76
-CTO-3326,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",102,256,39.9,"Ociosa (< 45%)",-22.55,"Nominal (>= -23.0 dBm)",0,13,4,11520,121.51,1.66,2469,13989,83
-CTO-3327,"Grande São Paulo (SP)","FWA 5G","Fibra 600 Mbps",68,128,53.1,"Maturação (45% - 74.9%)",-21.44,"Nominal (>= -23.0 dBm)",0,11,3,8640,126.83,1.57,1625,10265,74
-CTO-3328,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",169,256,65.9,"Maturação (45% - 74.9%)",-21.57,"Nominal (>= -23.0 dBm)",0,13,4,11520,123.26,1.21,3025,14545,77
-CTO-3329,"Nordeste Litoral (BA/PE)","FWA 5G","Fibra 600 Mbps",92,128,71.8,"Maturação (45% - 74.9%)",-22.77,"Nominal (>= -23.0 dBm)",0,10,3,8640,103.67,1.18,1351,9991,82
-CTO-3330,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",170,192,88.6,"Alta Densidade (>= 75%)",-22.47,"Nominal (>= -23.0 dBm)",1,11,3,8640,159.81,0.99,3228,11868,84
-CTO-3331,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",107,192,55.5,"Maturação (45% - 74.9%)",-19.25,"Nominal (>= -23.0 dBm)",0,10,3,8640,106.15,1.31,1785,10425,79
-CTO-3332,"Minas Gerais (MG)","FWA 5G","Fibra 600 Mbps",78,128,61.2,"Maturação (45% - 74.9%)",-20.45,"Nominal (>= -23.0 dBm)",0,7,2,5760,112.05,1.12,1175,6935,79
-CTO-3333,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",74,192,38.6,"Ociosa (< 45%)",-22,"Nominal (>= -23.0 dBm)",0,13,4,11520,106.65,1.35,1279,12799,78
-CTO-3334,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",61,256,24,"Ociosa (< 45%)",-20.27,"Nominal (>= -23.0 dBm)",0,7,2,5760,97.33,1.67,1190,6950,74
-CTO-3335,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",217,256,84.9,"Alta Densidade (>= 75%)",-26.45,"Degradado (-23.1 a -27.0 dBm)",0,37,10,28800,130.14,2.8,9489,38289,60
-CTO-3336,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",163,256,63.6,"Maturação (45% - 74.9%)",-22.05,"Nominal (>= -23.0 dBm)",0,12,3,8640,126.93,1.52,3774,12414,68
-CTO-3337,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",92,192,47.8,"Maturação (45% - 74.9%)",-21.61,"Nominal (>= -23.0 dBm)",0,14,4,11520,118.22,1.06,1383,12903,76
-CTO-3338,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",191,256,74.6,"Maturação (45% - 74.9%)",-27.83,"Crítico (< -27.0 dBm)",0,58,26,74880,133.9,4.99,15314,90194,27
-CTO-3339,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",145,192,75.7,"Alta Densidade (>= 75%)",-25.91,"Degradado (-23.1 a -27.0 dBm)",0,28,8,23040,107.1,2.48,4622,27662,56
-CTO-3340,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",126,192,65.5,"Maturação (45% - 74.9%)",-21.61,"Nominal (>= -23.0 dBm)",0,10,3,8640,108.54,1.16,1904,10544,68
-CTO-3341,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",138,256,53.9,"Maturação (45% - 74.9%)",-28.43,"Crítico (< -27.0 dBm)",0,43,19,54720,92.39,5.33,8155,62875,23
-CTO-3342,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 600 Mbps",194,256,75.6,"Alta Densidade (>= 75%)",-21.1,"Nominal (>= -23.0 dBm)",1,12,3,8640,126.34,0.95,2794,11434,77
-CTO-3343,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",125,192,65.2,"Maturação (45% - 74.9%)",-26.89,"Degradado (-23.1 a -27.0 dBm)",1,16,4,11520,162.82,1.88,4592,16112,64
-CTO-3344,"Minas Gerais (MG)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",80,256,31.3,"Ociosa (< 45%)",-27.65,"Crítico (< -27.0 dBm)",1,18,8,23040,152.44,3.32,4859,27899,35
-CTO-3345,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",225,256,88,"Alta Densidade (>= 75%)",-20.89,"Nominal (>= -23.0 dBm)",0,22,6,17280,111.37,1.58,4751,22031,80
-CTO-3346,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 300 Mbps",169,256,65.9,"Maturação (45% - 74.9%)",-19.57,"Nominal (>= -23.0 dBm)",1,10,3,8640,84.03,0.99,1687,10327,79
-CTO-3347,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",169,256,66,"Maturação (45% - 74.9%)",-22.93,"Nominal (>= -23.0 dBm)",1,7,2,5760,141.06,1.13,3233,8993,80
-CTO-3348,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",162,192,84.4,"Alta Densidade (>= 75%)",-21.21,"Nominal (>= -23.0 dBm)",0,17,5,14400,106.96,1.44,2994,17394,86
-CTO-3349,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",93,192,48.4,"Maturação (45% - 74.9%)",-20.49,"Nominal (>= -23.0 dBm)",0,14,4,11520,125.15,1.33,1858,13378,74
-CTO-3350,"Minas Gerais (MG)","FWA 5G","Fibra 300 Mbps",102,128,79.4,"Alta Densidade (>= 75%)",-20.57,"Nominal (>= -23.0 dBm)",0,15,4,11520,95.52,1.48,1730,13250,70
-CTO-3351,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",220,256,86,"Alta Densidade (>= 75%)",-25.48,"Degradado (-23.1 a -27.0 dBm)",0,44,12,34560,117.53,2.99,9277,43837,56
-CTO-3352,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",195,256,76,"Alta Densidade (>= 75%)",-23.69,"Degradado (-23.1 a -27.0 dBm)",1,21,6,17280,155.27,1.83,6649,23929,63
-CTO-3353,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",130,192,67.6,"Maturação (45% - 74.9%)",-21.48,"Nominal (>= -23.0 dBm)",0,13,4,11520,117.21,1.32,2414,13934,78
-CTO-3354,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",128,256,50.1,"Maturação (45% - 74.9%)",-22.76,"Nominal (>= -23.0 dBm)",0,17,5,14400,108.86,1.34,2241,16641,76
-CTO-3355,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",74,192,38.3,"Ociosa (< 45%)",-21.91,"Nominal (>= -23.0 dBm)",0,11,3,8640,131.04,1.41,1641,10281,82
-CTO-3356,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",178,256,69.5,"Maturação (45% - 74.9%)",-22.23,"Nominal (>= -23.0 dBm)",0,13,4,11520,107.04,1.32,3018,14538,69
-CTO-3357,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",118,192,61.2,"Maturação (45% - 74.9%)",-21.71,"Nominal (>= -23.0 dBm)",1,12,3,8640,142.08,0.83,1670,10310,84
-CTO-3358,"Sul Integrado (PR/SC)","FWA 5G","Fibra 600 Mbps",106,128,82.6,"Alta Densidade (>= 75%)",-28.38,"Crítico (< -27.0 dBm)",1,23,10,28800,124.23,4.14,6542,35342,32
-CTO-3359,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",218,256,85.2,"Alta Densidade (>= 75%)",-23.17,"Degradado (-23.1 a -27.0 dBm)",1,20,6,17280,155.3,1.99,8085,25365,67
-CTO-3360,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",61,256,23.9,"Ociosa (< 45%)",-20.75,"Nominal (>= -23.0 dBm)",0,9,3,8640,106.2,1.56,1213,9853,83
-CTO-3361,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",121,192,63,"Maturação (45% - 74.9%)",-22.67,"Nominal (>= -23.0 dBm)",1,11,3,8640,149.65,0.86,1869,10509,87
-CTO-3362,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",67,192,35,"Ociosa (< 45%)",-22.35,"Nominal (>= -23.0 dBm)",0,7,2,5760,87.83,1.74,1229,6989,83
-CTO-3363,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",98,192,51.1,"Maturação (45% - 74.9%)",-21.38,"Nominal (>= -23.0 dBm)",1,7,2,5760,143.37,0.98,1652,7412,78
-CTO-3364,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",177,256,69.1,"Maturação (45% - 74.9%)",-19.37,"Nominal (>= -23.0 dBm)",1,12,3,8640,164.05,0.84,2927,11567,78
-CTO-3365,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",160,192,83.5,"Alta Densidade (>= 75%)",-23.6,"Degradado (-23.1 a -27.0 dBm)",0,30,8,23040,112.02,2.6,5592,28632,52
-CTO-3366,"Rio & Baixada (RJ)","FWA 5G","Fibra 300 Mbps",108,128,84.3,"Alta Densidade (>= 75%)",-25.46,"Degradado (-23.1 a -27.0 dBm)",0,25,7,20160,105.95,2.92,4009,24169,58
-CTO-3367,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",85,256,33.2,"Ociosa (< 45%)",-20.83,"Nominal (>= -23.0 dBm)",1,10,3,8640,138.25,1.37,1932,10572,87
-CTO-3368,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",82,256,32,"Ociosa (< 45%)",-27.92,"Crítico (< -27.0 dBm)",0,26,11,31680,113.9,5.01,5615,37295,38
-CTO-3369,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",142,192,73.8,"Maturação (45% - 74.9%)",-22.49,"Nominal (>= -23.0 dBm)",0,17,5,14400,91.95,1.56,2444,16844,75
-CTO-3370,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 300 Mbps",229,256,89.5,"Alta Densidade (>= 75%)",-20.84,"Nominal (>= -23.0 dBm)",0,19,5,14400,105.37,1.54,4459,18859,81
-CTO-3371,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",103,192,53.5,"Maturação (45% - 74.9%)",-22.61,"Nominal (>= -23.0 dBm)",0,8,2,5760,133.1,1.41,2320,8080,74
-CTO-3372,"Rio & Baixada (RJ)","FWA 5G","Fibra 600 Mbps",49,128,38.5,"Ociosa (< 45%)",-20.56,"Nominal (>= -23.0 dBm)",0,4,1,2880,122.91,1.56,1127,4007,80
-CTO-3373,"Sul Integrado (PR/SC)","FWA 5G","Fibra 600 Mbps",40,128,31.2,"Ociosa (< 45%)",-22.24,"Nominal (>= -23.0 dBm)",0,7,2,5760,126.13,1.42,860,6620,69
-CTO-3374,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",226,256,88.4,"Alta Densidade (>= 75%)",-27.51,"Crítico (< -27.0 dBm)",1,38,17,48960,164.48,3.2,14274,63234,38
-CTO-3375,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",76,192,39.6,"Ociosa (< 45%)",-24.54,"Degradado (-23.1 a -27.0 dBm)",0,14,4,11520,90.03,2.71,2225,13745,52
-CTO-3376,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",63,192,32.8,"Ociosa (< 45%)",-19.73,"Nominal (>= -23.0 dBm)",1,5,1,2880,100.54,1.32,1003,3883,88
-CTO-3377,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",91,256,35.4,"Ociosa (< 45%)",-24.27,"Degradado (-23.1 a -27.0 dBm)",0,23,6,17280,82.18,3.35,3006,20286,52
-CTO-3378,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",102,192,52.9,"Maturação (45% - 74.9%)",-20.98,"Nominal (>= -23.0 dBm)",1,11,3,8640,151.15,0.82,1517,10157,90
-CTO-3379,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",188,256,73.5,"Maturação (45% - 74.9%)",-29.18,"Crítico (< -27.0 dBm)",1,34,15,43200,164.89,3.89,14470,57670,30
-CTO-3380,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",100,192,52.3,"Maturação (45% - 74.9%)",-27.43,"Crítico (< -27.0 dBm)",0,35,15,43200,119.37,4.63,6632,49832,22
-CTO-3381,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",156,192,81,"Alta Densidade (>= 75%)",-22.53,"Nominal (>= -23.0 dBm)",0,19,5,14400,120.39,1.04,2344,16744,84
-CTO-3382,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",124,256,48.6,"Maturação (45% - 74.9%)",-26.43,"Degradado (-23.1 a -27.0 dBm)",0,24,7,20160,113.76,2.97,5027,25187,48
-CTO-3383,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 300 Mbps",168,192,87.5,"Alta Densidade (>= 75%)",-21.28,"Nominal (>= -23.0 dBm)",1,14,4,11520,94.69,0.77,1470,12990,92
-CTO-3384,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 300 Mbps",166,192,86.7,"Alta Densidade (>= 75%)",-20.39,"Nominal (>= -23.0 dBm)",1,13,4,11520,109.56,1,2182,13702,89
-CTO-3385,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",101,192,52.5,"Maturação (45% - 74.9%)",-24.33,"Degradado (-23.1 a -27.0 dBm)",0,22,6,17280,96.1,3.19,3715,20995,52
-CTO-3386,"Grande São Paulo (SP)","FWA 5G","Fibra 600 Mbps",35,128,27.3,"Ociosa (< 45%)",-25.67,"Degradado (-23.1 a -27.0 dBm)",0,13,4,11520,130.3,2.69,1472,12992,48
-CTO-3387,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",119,256,46.3,"Maturação (45% - 74.9%)",-21.62,"Nominal (>= -23.0 dBm)",1,10,3,8640,160.23,0.97,2219,10859,86
-CTO-3388,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",103,192,53.4,"Maturação (45% - 74.9%)",-28.99,"Crítico (< -27.0 dBm)",0,31,14,40320,131.75,4.85,7898,48218,36
-CTO-3389,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 600 Mbps",160,192,83.5,"Alta Densidade (>= 75%)",-21.54,"Nominal (>= -23.0 dBm)",1,8,2,5760,125.75,1.08,2608,8368,92
-CTO-3390,"Minas Gerais (MG)","FWA 5G","Fibra 300 Mbps",93,128,72.3,"Maturação (45% - 74.9%)",-22.36,"Nominal (>= -23.0 dBm)",0,12,3,8640,90.62,1.31,1325,9965,84
-CTO-3391,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",61,192,31.9,"Ociosa (< 45%)",-30.08,"Crítico (< -27.0 dBm)",0,25,11,31680,82.28,5.6,3373,35053,36
-CTO-3392,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 300 Mbps",164,192,85.5,"Alta Densidade (>= 75%)",-19.12,"Nominal (>= -23.0 dBm)",0,20,6,17280,106.15,1.11,2319,19599,69
-CTO-3393,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",135,192,70.5,"Maturação (45% - 74.9%)",-21.24,"Nominal (>= -23.0 dBm)",1,8,2,5760,156.39,0.9,2280,8040,76
-CTO-3394,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 600 Mbps",118,192,61.4,"Maturação (45% - 74.9%)",-19.11,"Nominal (>= -23.0 dBm)",1,12,3,8640,130.19,1.04,1917,10557,80
-CTO-3395,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",137,192,71.3,"Maturação (45% - 74.9%)",-20.97,"Nominal (>= -23.0 dBm)",0,12,3,8640,127.26,1.37,2866,11506,81
-CTO-3396,"Rio & Baixada (RJ)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",129,192,67.4,"Maturação (45% - 74.9%)",-20.85,"Nominal (>= -23.0 dBm)",1,12,3,8640,147.95,0.86,1970,10610,85
-CTO-3397,"Grande São Paulo (SP)","FWA 5G","Fibra 600 Mbps",59,128,46,"Maturação (45% - 74.9%)",-24.43,"Degradado (-23.1 a -27.0 dBm)",0,16,4,11520,133.93,2.67,2532,14052,47
-CTO-3398,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",193,256,75.3,"Alta Densidade (>= 75%)",-19.4,"Nominal (>= -23.0 dBm)",0,15,4,11520,90.73,1.06,2227,13747,71
-CTO-3399,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",146,192,75.8,"Alta Densidade (>= 75%)",-19.5,"Nominal (>= -23.0 dBm)",0,17,5,14400,105.47,1.16,2143,16543,78
-CTO-3400,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",61,256,24,"Ociosa (< 45%)",-22.76,"Nominal (>= -23.0 dBm)",0,12,3,8640,90.72,1.74,1155,9795,80
-CTO-3401,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 600 Mbps",154,192,80.2,"Alta Densidade (>= 75%)",-19.47,"Nominal (>= -23.0 dBm)",1,7,2,5760,109.33,1.13,2283,8043,82
-CTO-3402,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",194,256,75.9,"Alta Densidade (>= 75%)",-22.68,"Nominal (>= -23.0 dBm)",1,14,4,11520,158.09,0.87,3202,14722,83
-CTO-3403,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",214,256,83.7,"Alta Densidade (>= 75%)",-22.9,"Nominal (>= -23.0 dBm)",1,10,3,8640,133.26,0.82,2806,11446,78
-CTO-3404,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",161,192,83.9,"Alta Densidade (>= 75%)",-19,"Nominal (>= -23.0 dBm)",1,11,3,8640,156.34,0.89,2688,11328,82
-CTO-3405,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",80,256,31.1,"Ociosa (< 45%)",-21.98,"Nominal (>= -23.0 dBm)",0,13,4,11520,117.16,1.32,1485,13005,70
-CTO-3406,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",146,256,57,"Maturação (45% - 74.9%)",-28.83,"Crítico (< -27.0 dBm)",0,46,20,57600,133.64,4.93,11543,69143,28
-CTO-3407,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",167,256,65.2,"Maturação (45% - 74.9%)",-28.82,"Crítico (< -27.0 dBm)",0,55,24,69120,118.53,5.59,13278,82398,37
-CTO-3408,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",94,192,48.7,"Maturação (45% - 74.9%)",-21.75,"Nominal (>= -23.0 dBm)",0,8,2,5760,86,1.45,1407,7167,84
-CTO-3409,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",190,256,74.2,"Maturação (45% - 74.9%)",-20.93,"Nominal (>= -23.0 dBm)",0,18,5,14400,90.23,1.36,2798,17198,69
-CTO-3410,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",147,256,57.3,"Maturação (45% - 74.9%)",-20.41,"Nominal (>= -23.0 dBm)",1,13,4,11520,154.77,0.92,2512,14032,86
-CTO-3411,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",223,256,87.3,"Alta Densidade (>= 75%)",-20.2,"Nominal (>= -23.0 dBm)",1,10,3,8640,146.48,1.13,4429,13069,83
-CTO-3412,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",151,256,59,"Maturação (45% - 74.9%)",-21.85,"Nominal (>= -23.0 dBm)",1,12,3,8640,152.83,0.98,2714,11354,79
-CTO-3413,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",155,192,80.5,"Alta Densidade (>= 75%)",-21.66,"Nominal (>= -23.0 dBm)",1,9,3,8640,163.44,1,3040,11680,76
-CTO-3414,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",125,256,49,"Maturação (45% - 74.9%)",-28.96,"Crítico (< -27.0 dBm)",0,38,17,48960,98.91,4.95,7344,56304,31
-CTO-3415,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 600 Mbps",97,192,50.5,"Maturação (45% - 74.9%)",-22.29,"Nominal (>= -23.0 dBm)",1,9,3,8640,117.09,0.82,1118,9758,76
-CTO-3416,"Grande São Paulo (SP)","FWA 5G","Fibra 600 Mbps",70,128,54.7,"Maturação (45% - 74.9%)",-23.83,"Degradado (-23.1 a -27.0 dBm)",0,17,5,14400,135.77,2.36,2692,17092,53
-CTO-3417,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",99,192,51.8,"Maturação (45% - 74.9%)",-21.22,"Nominal (>= -23.0 dBm)",1,4,1,2880,116.88,0.95,1319,4199,90
-CTO-3418,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",58,192,30,"Ociosa (< 45%)",-22.68,"Nominal (>= -23.0 dBm)",0,8,2,5760,122.99,1.28,1096,6856,69
-CTO-3419,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",147,256,57.4,"Maturação (45% - 74.9%)",-25.42,"Degradado (-23.1 a -27.0 dBm)",0,29,8,23040,128.35,2.79,6317,29357,55
-CTO-3420,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",59,256,23.1,"Ociosa (< 45%)",-29.25,"Crítico (< -27.0 dBm)",0,18,8,23040,119.2,5.46,4608,27648,25
-CTO-3421,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",70,256,27.3,"Ociosa (< 45%)",-30.21,"Crítico (< -27.0 dBm)",0,26,11,31680,112.32,4.69,4425,36105,38
-CTO-3422,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",191,256,74.6,"Maturação (45% - 74.9%)",-27.75,"Crítico (< -27.0 dBm)",0,56,25,72000,111.08,4.97,12653,84653,31
-CTO-3423,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",65,256,25.3,"Ociosa (< 45%)",-21.95,"Nominal (>= -23.0 dBm)",0,6,2,5760,139.43,1.54,1675,7435,85
-CTO-3424,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 300 Mbps",108,192,56.2,"Maturação (45% - 74.9%)",-20.23,"Nominal (>= -23.0 dBm)",0,11,3,8640,99.95,1.34,1736,10376,78
-CTO-3425,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",198,256,77.5,"Alta Densidade (>= 75%)",-28.92,"Crítico (< -27.0 dBm)",0,60,26,74880,113.77,4.68,12651,87531,35
-CTO-3426,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",124,256,48.5,"Maturação (45% - 74.9%)",-28.19,"Crítico (< -27.0 dBm)",1,20,9,25920,125.81,3.91,7320,33240,38
-CTO-3427,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",195,256,76.3,"Alta Densidade (>= 75%)",-26.54,"Degradado (-23.1 a -27.0 dBm)",0,33,9,25920,111.83,2.6,6804,32724,51
-CTO-3428,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 300 Mbps",167,192,87,"Alta Densidade (>= 75%)",-21.88,"Nominal (>= -23.0 dBm)",0,18,5,14400,115.1,1.4,3229,17629,77
-CTO-3429,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",192,256,75,"Alta Densidade (>= 75%)",-26.85,"Degradado (-23.1 a -27.0 dBm)",0,32,9,25920,121.69,3.1,8692,34612,57
-CTO-3430,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",105,192,54.7,"Maturação (45% - 74.9%)",-21.96,"Nominal (>= -23.0 dBm)",0,14,4,11520,125.88,1.17,1856,13376,76
-CTO-3431,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",220,256,85.9,"Alta Densidade (>= 75%)",-23.77,"Degradado (-23.1 a -27.0 dBm)",0,39,11,31680,112.35,3.1,9195,40875,56
-CTO-3432,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",133,256,52,"Maturação (45% - 74.9%)",-28.58,"Crítico (< -27.0 dBm)",0,42,18,51840,127.58,4.86,9896,61736,32
-CTO-3433,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",66,256,25.9,"Ociosa (< 45%)",-20.91,"Nominal (>= -23.0 dBm)",0,5,1,2880,111.34,1.6,1411,4291,85
-CTO-3434,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",67,256,26.1,"Ociosa (< 45%)",-21.7,"Nominal (>= -23.0 dBm)",1,5,1,2880,160.22,1.22,1572,4452,90
-CTO-3435,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",175,256,68.4,"Maturação (45% - 74.9%)",-22.06,"Nominal (>= -23.0 dBm)",0,14,4,11520,125.95,1.34,3544,15064,78
-CTO-3436,"Rio & Baixada (RJ)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",59,256,22.9,"Ociosa (< 45%)",-20.25,"Nominal (>= -23.0 dBm)",1,8,2,5760,159.58,1.31,1480,7240,78
-CTO-3437,"Sul Integrado (PR/SC)","FWA 5G","Fibra 600 Mbps",63,128,48.9,"Maturação (45% - 74.9%)",-27.86,"Crítico (< -27.0 dBm)",0,19,8,23040,129.62,5.16,5056,28096,32
-CTO-3438,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",166,256,64.8,"Maturação (45% - 74.9%)",-23.88,"Degradado (-23.1 a -27.0 dBm)",0,31,9,25920,122.1,2.58,6275,32195,52
-CTO-3439,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",198,256,77.2,"Alta Densidade (>= 75%)",-21.35,"Nominal (>= -23.0 dBm)",0,18,5,14400,96.11,1.41,3220,17620,73
-CTO-3440,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",225,256,87.9,"Alta Densidade (>= 75%)",-21.73,"Nominal (>= -23.0 dBm)",0,23,6,17280,125.26,1.07,3619,20899,83
-CTO-3441,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",104,192,54.3,"Maturação (45% - 74.9%)",-23.85,"Degradado (-23.1 a -27.0 dBm)",0,21,6,17280,90.22,2.95,3322,20602,46
-CTO-3442,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",145,192,75.4,"Alta Densidade (>= 75%)",-19.97,"Nominal (>= -23.0 dBm)",0,12,3,8640,106.57,1.5,2781,11421,79
-CTO-3443,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 300 Mbps",74,192,38.8,"Ociosa (< 45%)",-21.88,"Nominal (>= -23.0 dBm)",1,8,2,5760,91.96,1.35,1102,6862,88
-CTO-3444,"Rio & Baixada (RJ)","FTTH GPON","Fibra 300 Mbps",129,192,67.1,"Maturação (45% - 74.9%)",-25.46,"Degradado (-23.1 a -27.0 dBm)",0,24,7,20160,104.02,2.68,4315,24475,55
-CTO-3445,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",93,192,48.2,"Maturação (45% - 74.9%)",-28.43,"Crítico (< -27.0 dBm)",1,19,8,23040,127.06,3.95,5601,28641,29
-CTO-3446,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",73,192,38.1,"Ociosa (< 45%)",-22.15,"Nominal (>= -23.0 dBm)",1,8,2,5760,150.75,1.05,1387,7147,84
-CTO-3447,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",127,192,65.9,"Maturação (45% - 74.9%)",-20.17,"Nominal (>= -23.0 dBm)",0,12,3,8640,131.5,1.14,2285,10925,85
-CTO-3448,"Minas Gerais (MG)","FTTH GPON","Fibra 300 Mbps",230,256,90,"Alta Densidade (>= 75%)",-21.41,"Nominal (>= -23.0 dBm)",0,20,6,17280,91.28,1.24,3124,20404,85
-CTO-3449,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",167,192,86.9,"Alta Densidade (>= 75%)",-21.92,"Nominal (>= -23.0 dBm)",1,11,3,8640,157.89,0.88,2784,11424,80
-CTO-3450,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 300 Mbps",58,256,22.8,"Ociosa (< 45%)",-21.71,"Nominal (>= -23.0 dBm)",1,5,1,2880,104.58,1.04,757,3637,88
-CTO-3451,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",169,192,88,"Alta Densidade (>= 75%)",-27.8,"Crítico (< -27.0 dBm)",0,56,25,72000,128.47,5.25,13678,85678,30
-CTO-3452,"Rio & Baixada (RJ)","FWA 5G","Fibra 600 Mbps",91,128,70.9,"Maturação (45% - 74.9%)",-29.31,"Crítico (< -27.0 dBm)",0,26,11,31680,128.48,4.98,6987,38667,36
-CTO-3453,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",227,256,88.6,"Alta Densidade (>= 75%)",-22.5,"Nominal (>= -23.0 dBm)",0,23,6,17280,110.77,1.58,4767,22047,78
-CTO-3454,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",71,192,37.1,"Ociosa (< 45%)",-29.98,"Crítico (< -27.0 dBm)",1,12,5,14400,158.26,4.01,5407,19807,33
-CTO-3455,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",104,256,40.6,"Ociosa (< 45%)",-29.71,"Crítico (< -27.0 dBm)",0,34,15,43200,113.11,4.45,6282,49482,35
-CTO-3456,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",228,256,89.2,"Alta Densidade (>= 75%)",-25.01,"Degradado (-23.1 a -27.0 dBm)",1,20,6,17280,139.95,2.06,7888,25168,57
-CTO-3457,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",78,192,40.7,"Ociosa (< 45%)",-19.01,"Nominal (>= -23.0 dBm)",1,4,1,2880,167.64,1.4,2197,5077,76
-CTO-3458,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",101,256,39.3,"Ociosa (< 45%)",-21.36,"Nominal (>= -23.0 dBm)",0,10,3,8640,109.32,1.55,2054,10694,76
-CTO-3459,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 600 Mbps",168,192,87.7,"Alta Densidade (>= 75%)",-18.69,"Nominal (>= -23.0 dBm)",0,19,5,14400,122.4,1.28,3159,17559,71
-CTO-3460,"Minas Gerais (MG)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",131,192,68.3,"Maturação (45% - 74.9%)",-21.02,"Nominal (>= -23.0 dBm)",1,12,3,8640,152.08,0.91,2176,10816,86
-CTO-3461,"Sul Integrado (PR/SC)","FTTH XGS-PON","Fibra 300 Mbps",168,256,65.8,"Maturação (45% - 74.9%)",-18.94,"Nominal (>= -23.0 dBm)",1,9,3,8640,102.03,1.05,2160,10800,80
-CTO-3462,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",198,256,77.3,"Alta Densidade (>= 75%)",-24.42,"Degradado (-23.1 a -27.0 dBm)",0,36,10,28800,126.87,2.98,8983,37783,57
-CTO-3463,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 300 Mbps",214,256,83.4,"Alta Densidade (>= 75%)",-23.62,"Degradado (-23.1 a -27.0 dBm)",0,42,12,34560,101.4,2.5,6510,41070,51
-CTO-3464,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 300 Mbps",219,256,85.5,"Alta Densidade (>= 75%)",-23.04,"Degradado (-23.1 a -27.0 dBm)",0,40,11,31680,115.35,2.71,8215,39895,51
-CTO-3465,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 600 Mbps",123,192,64.1,"Maturação (45% - 74.9%)",-24.35,"Degradado (-23.1 a -27.0 dBm)",0,27,8,23040,127.35,2.94,5526,28566,57
-CTO-3466,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 300 Mbps",176,256,68.7,"Maturação (45% - 74.9%)",-19.25,"Nominal (>= -23.0 dBm)",0,19,5,14400,112.94,1.42,3387,17787,69
-CTO-3467,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",65,256,25.5,"Ociosa (< 45%)",-22.71,"Nominal (>= -23.0 dBm)",1,5,1,2880,152.49,1.29,1534,4414,92
-CTO-3468,"Nordeste Litoral (BA/PE)","FWA 5G","Fibra 300 Mbps",90,128,70.2,"Maturação (45% - 74.9%)",-24.58,"Degradado (-23.1 a -27.0 dBm)",0,18,5,14400,93.2,2.93,2949,17349,52
-CTO-3469,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",178,256,69.7,"Maturação (45% - 74.9%)",-21.36,"Nominal (>= -23.0 dBm)",1,12,3,8640,162.42,1.13,3920,12560,78
-CTO-3470,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",185,256,72.1,"Maturação (45% - 74.9%)",-23.52,"Degradado (-23.1 a -27.0 dBm)",1,18,5,14400,167.15,1.75,6494,20894,58
-CTO-3471,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",145,192,75.6,"Alta Densidade (>= 75%)",-21.47,"Nominal (>= -23.0 dBm)",0,13,4,11520,97.08,1.08,1824,13344,78
-CTO-3472,"Sul Integrado (PR/SC)","FTTH GPON","Fibra 300 Mbps",134,192,70,"Maturação (45% - 74.9%)",-23.99,"Degradado (-23.1 a -27.0 dBm)",0,25,7,20160,95.6,3.11,4781,24941,49
-CTO-3473,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 600 Mbps",159,192,82.7,"Alta Densidade (>= 75%)",-18.63,"Nominal (>= -23.0 dBm)",0,12,3,8640,121.64,1.24,2878,11518,71
-CTO-3474,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",114,192,59.4,"Maturação (45% - 74.9%)",-26.07,"Degradado (-23.1 a -27.0 dBm)",1,16,4,11520,157.63,1.8,3881,15401,61
-CTO-3475,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",82,256,31.9,"Ociosa (< 45%)",-24.01,"Degradado (-23.1 a -27.0 dBm)",1,7,2,5760,133.12,2.57,3366,9126,54
-CTO-3476,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",76,256,29.6,"Ociosa (< 45%)",-20.82,"Nominal (>= -23.0 dBm)",0,9,3,8640,81.27,1.67,1238,9878,70
-CTO-3477,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",162,256,63.2,"Maturação (45% - 74.9%)",-24.25,"Degradado (-23.1 a -27.0 dBm)",0,33,9,25920,88.37,3,5154,31074,56
-CTO-3478,"Grande São Paulo (SP)","FWA 5G","Fibra 600 Mbps",70,128,54.9,"Maturação (45% - 74.9%)",-21.87,"Nominal (>= -23.0 dBm)",0,9,3,8640,131.16,1.31,1443,10083,83
-CTO-3479,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",198,256,77.4,"Alta Densidade (>= 75%)",-20.48,"Nominal (>= -23.0 dBm)",0,17,5,14400,130.62,1.23,3817,18217,78
-CTO-3480,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",111,256,43.4,"Ociosa (< 45%)",-23.78,"Degradado (-23.1 a -27.0 dBm)",0,21,6,17280,107.58,3.4,4872,22152,48
-CTO-3481,"Nordeste Litoral (BA/PE)","FWA 5G","Fibra 1 Gbps + Wi-Fi 6",105,128,81.7,"Alta Densidade (>= 75%)",-20.47,"Nominal (>= -23.0 dBm)",1,8,2,5760,144.63,1.09,1986,7746,77
-CTO-3482,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",121,192,63.2,"Maturação (45% - 74.9%)",-22.04,"Nominal (>= -23.0 dBm)",0,11,3,8640,127.29,1.45,2680,11320,78
-CTO-3483,"Grande São Paulo (SP)","FTTH GPON","Fibra 300 Mbps",206,256,80.5,"Alta Densidade (>= 75%)",-25.02,"Degradado (-23.1 a -27.0 dBm)",0,39,11,31680,106.29,2.61,6858,38538,53
-CTO-3484,"Rio & Baixada (RJ)","FTTH XGS-PON","Fibra 300 Mbps",101,192,52.6,"Maturação (45% - 74.9%)",-18.97,"Nominal (>= -23.0 dBm)",0,13,4,11520,98.49,1.26,1504,13024,77
-CTO-3485,"Rio & Baixada (RJ)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",160,256,62.4,"Maturação (45% - 74.9%)",-22.78,"Nominal (>= -23.0 dBm)",1,11,3,8640,158.33,0.79,2402,11042,81
-CTO-3486,"Minas Gerais (MG)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",188,256,73.3,"Maturação (45% - 74.9%)",-20.87,"Nominal (>= -23.0 dBm)",1,12,3,8640,143.74,1.09,3535,12175,90
-CTO-3487,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",145,256,56.8,"Maturação (45% - 74.9%)",-19.5,"Nominal (>= -23.0 dBm)",0,15,4,11520,124.38,1.4,3030,14550,72
-CTO-3488,"Rio & Baixada (RJ)","FTTH GPON","Fibra 600 Mbps",72,192,37.4,"Ociosa (< 45%)",-20.24,"Nominal (>= -23.0 dBm)",0,10,3,8640,121.43,1.71,1794,10434,86
-CTO-3489,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",99,256,38.6,"Ociosa (< 45%)",-29.54,"Crítico (< -27.0 dBm)",1,22,10,28800,167.16,4.21,8360,37160,41
-CTO-3490,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 300 Mbps",211,256,82.4,"Alta Densidade (>= 75%)",-26.34,"Degradado (-23.1 a -27.0 dBm)",0,37,10,28800,84.59,2.73,5847,34647,58
-CTO-3491,"Minas Gerais (MG)","FTTH GPON","Fibra 600 Mbps",139,256,54.4,"Maturação (45% - 74.9%)",-29.29,"Crítico (< -27.0 dBm)",0,47,21,60480,121.06,4.35,8784,69264,23
-CTO-3492,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",145,256,56.5,"Maturação (45% - 74.9%)",-22.65,"Nominal (>= -23.0 dBm)",0,15,4,11520,130.01,1.52,3439,14959,77
-CTO-3493,"Nordeste Litoral (BA/PE)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",152,192,79.3,"Alta Densidade (>= 75%)",-20.42,"Nominal (>= -23.0 dBm)",1,8,2,5760,136.56,1.01,2516,8276,80
-CTO-3494,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",202,256,79.1,"Alta Densidade (>= 75%)",-24.52,"Degradado (-23.1 a -27.0 dBm)",0,35,10,28800,137.67,2.9,9678,38478,47
-CTO-3495,"Grande São Paulo (SP)","FTTH GPON","Fibra 1 Gbps + Wi-Fi 6",54,192,28.1,"Ociosa (< 45%)",-21.34,"Nominal (>= -23.0 dBm)",1,4,1,2880,165.83,1.37,1472,4352,77
-CTO-3496,"Nordeste Litoral (BA/PE)","FTTH GPON","Fibra 600 Mbps",169,256,66.1,"Maturação (45% - 74.9%)",-29.49,"Crítico (< -27.0 dBm)",0,51,22,63360,114.23,4.99,11560,74920,23
-CTO-3497,"Grande São Paulo (SP)","FTTH XGS-PON","Fibra 1 Gbps + Wi-Fi 6",136,192,70.9,"Maturação (45% - 74.9%)",-19.01,"Nominal (>= -23.0 dBm)",1,6,2,5760,168.8,1.09,3003,8763,89
-CTO-3498,"Minas Gerais (MG)","FWA 5G","Fibra 1 Gbps + Wi-Fi 6",37,128,28.7,"Ociosa (< 45%)",-24.3,"Degradado (-23.1 a -27.0 dBm)",1,5,1,2880,153.61,2.51,1712,4592,60
-CTO-3499,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",194,256,75.6,"Alta Densidade (>= 75%)",-20.93,"Nominal (>= -23.0 dBm)",0,19,5,14400,130.78,1.53,4658,19058,76
-CTO-3500,"Grande São Paulo (SP)","FTTH GPON","Fibra 600 Mbps",177,256,69.1,"Maturação (45% - 74.9%)",-29.78,"Crítico (< -27.0 dBm)",1,27,12,34560,126.06,3.97,10630,45190,34
+cluster_id,regional_uf,tecnologia_acesso,plano_predominante,assinantes_ativos,portas_cto_instaladas,ocupacao_cto_pct,potencia_rx_media_dbm,possui_wifi6_mesh,chamados_suporte_mes,truck_rolls_mes,custo_truck_roll_anual_rs,arpu_mensal_rs,churn_mensal_pct,receita_perdida_churn_anual_rs,nps_rede,saude_optica,faixa_ocupacao_cto,perda_total_anual_rs
+CTO-3001,Sul Integrado (PR/SC),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,95,192,49.7,-25.03,1,12,3,8640.0,146.14,1.99,3315.33,66,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),11955.33
+CTO-3002,Rio & Baixada (RJ),FWA 5G,Fibra 600 Mbps,88,128,68.5,-28.84,0,29,13,37440.0,121.69,4.54,5834.11,27,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),43274.11
+CTO-3003,Nordeste Litoral (BA/PE),FWA 5G,Fibra 1 Gbps + Wi-Fi 6,84,128,65.8,-28.33,1,19,8,23040.0,142.78,4.04,5814.46,40,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),28854.46
+CTO-3004,Sul Integrado (PR/SC),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,84,256,32.8,-26.19,1,12,3,8640.0,158.64,2.51,4013.72,53,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),12653.72
+CTO-3005,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,170,256,66.4,-19.51,0,17,5,14400.0,132.04,1.1,2962.98,80,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),17362.98
+CTO-3006,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,156,256,61.1,-28.89,0,45,20,57600.0,81.04,5.47,8298.37,25,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),65898.37
+CTO-3007,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,110,192,57.5,-28.49,0,35,15,43200.0,127.08,4.32,7246.61,31,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),50446.61
+CTO-3008,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,149,256,58.2,-24.82,0,32,9,25920.0,128.29,2.56,5872.19,53,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),31792.19
+CTO-3009,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,222,256,86.8,-20.06,0,22,6,17280.0,131.69,1.25,4385.28,75,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),21665.28
+CTO-3010,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 300 Mbps,102,192,53.3,-19.78,1,4,1,2880.0,99.31,0.84,1021.07,91,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),3901.07
+CTO-3011,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,229,256,89.5,-23.1,1,27,8,23040.0,148.52,1.97,8040.22,65,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),31080.22
+CTO-3012,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,116,192,60.4,-22.48,0,15,4,11520.0,110.18,1.08,1656.4,85,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13176.4
+CTO-3013,Minas Gerais (MG),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,60,256,23.6,-18.78,1,7,2,5760.0,154.64,1.12,1247.02,76,Nominal (>= -23.0 dBm),Ociosa (< 45%),7007.02
+CTO-3014,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,146,256,56.9,-22.55,0,11,3,8640.0,125.39,1.41,3097.53,72,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11737.53
+CTO-3015,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,76,256,29.5,-20.89,0,10,3,8640.0,122.34,1.5,1673.61,73,Nominal (>= -23.0 dBm),Ociosa (< 45%),10313.61
+CTO-3016,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,207,256,80.8,-22.86,1,8,2,5760.0,164.9,0.94,3850.35,83,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),9610.35
+CTO-3017,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,132,192,68.6,-24.48,0,24,7,20160.0,123.55,3.14,6145.08,50,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),26305.08
+CTO-3018,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,156,256,60.8,-21.42,0,16,4,11520.0,132.56,1.59,3945.62,73,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),15465.62
+CTO-3019,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,192,256,75.1,-18.69,1,14,4,11520.0,157.38,1.0,3626.04,89,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),15146.04
+CTO-3020,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,189,256,73.7,-21.89,0,16,4,11520.0,117.39,1.07,2848.77,72,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14368.77
+CTO-3021,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,110,256,43.1,-22.08,0,15,4,11520.0,98.78,1.33,1734.18,81,Nominal (>= -23.0 dBm),Ociosa (< 45%),13254.18
+CTO-3022,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,170,192,88.3,-26.45,0,35,10,28800.0,126.06,2.48,6377.63,56,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),35177.63
+CTO-3023,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 600 Mbps,195,256,76.0,-21.59,0,14,4,11520.0,108.41,1.41,3576.88,79,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),15096.88
+CTO-3024,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,72,192,37.6,-21.1,0,7,2,5760.0,115.58,1.71,1707.63,74,Nominal (>= -23.0 dBm),Ociosa (< 45%),7467.63
+CTO-3025,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,207,256,80.9,-18.68,1,13,4,11520.0,153.13,1.04,3955.9,78,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),15475.9
+CTO-3026,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,130,192,67.6,-27.43,0,43,19,54720.0,131.29,4.77,9769.55,23,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),64489.55
+CTO-3027,Rio & Baixada (RJ),FWA 5G,Fibra 300 Mbps,99,128,77.0,-25.38,0,19,5,14400.0,101.43,2.71,3265.52,48,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),17665.52
+CTO-3028,Grande São Paulo (SP),FWA 5G,Fibra 600 Mbps,63,128,49.4,-21.18,0,10,3,8640.0,133.57,1.48,1494.49,76,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10134.49
+CTO-3029,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,203,256,79.4,-23.94,0,38,11,31680.0,130.87,3.14,10010.3,56,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),41690.3
+CTO-3030,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,47,192,24.3,-19.52,0,9,3,8640.0,104.02,1.41,827.21,86,Nominal (>= -23.0 dBm),Ociosa (< 45%),9467.21
+CTO-3031,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,70,192,36.6,-28.16,0,26,11,31680.0,121.23,5.51,5611.01,37,Crítico (< -27.0 dBm),Ociosa (< 45%),37291.01
+CTO-3032,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,58,256,22.7,-24.39,0,10,3,8640.0,107.28,3.1,2314.67,53,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),10954.67
+CTO-3033,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,167,192,87.1,-20.87,0,13,4,11520.0,126.54,1.58,4006.66,76,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),15526.66
+CTO-3034,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,108,192,56.0,-29.01,0,32,14,40320.0,118.75,4.47,6879.33,25,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),47199.33
+CTO-3035,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,133,192,69.1,-22.86,1,12,3,8640.0,157.07,1.07,2682.32,79,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11322.32
+CTO-3036,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,167,192,86.8,-21.42,1,14,4,11520.0,162.97,0.85,2776.03,78,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),14296.03
+CTO-3037,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,226,256,88.2,-22.37,0,23,6,17280.0,110.24,1.38,4125.8,84,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),21405.8
+CTO-3038,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 600 Mbps,132,256,51.6,-23.54,1,12,3,8640.0,127.97,2.31,4682.47,58,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),13322.47
+CTO-3039,Grande São Paulo (SP),FTTH XGS-PON,Fibra 300 Mbps,157,256,61.4,-20.24,1,10,3,8640.0,114.52,0.9,1941.8,84,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10581.8
+CTO-3040,Sul Integrado (PR/SC),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,147,192,76.7,-20.87,1,7,2,5760.0,157.75,1.11,3088.81,77,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),8848.81
+CTO-3041,Rio & Baixada (RJ),FWA 5G,Fibra 600 Mbps,71,128,55.7,-28.72,1,13,6,17280.0,123.15,3.84,4029.07,35,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),21309.07
+CTO-3042,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,73,192,37.9,-27.25,0,23,10,28800.0,98.48,5.13,4425.57,36,Crítico (< -27.0 dBm),Ociosa (< 45%),33225.57
+CTO-3043,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,90,192,47.0,-28.05,0,32,14,40320.0,103.9,4.41,4948.55,33,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),45268.55
+CTO-3044,Rio & Baixada (RJ),FWA 5G,Fibra 300 Mbps,68,128,52.8,-19.61,0,6,2,5760.0,104.05,1.45,1231.12,74,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),6991.12
+CTO-3045,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,181,256,70.7,-19.18,1,12,3,8640.0,154.75,0.99,3327.56,76,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11967.56
+CTO-3046,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,143,192,74.7,-25.4,0,31,9,25920.0,123.68,2.7,5730.34,55,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),31650.34
+CTO-3047,Rio & Baixada (RJ),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,191,256,74.6,-26.87,1,22,6,17280.0,158.72,2.16,7857.78,53,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),25137.78
+CTO-3048,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 600 Mbps,205,256,80.2,-21.85,1,8,2,5760.0,120.56,1.01,2995.43,83,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),8755.43
+CTO-3049,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,123,192,64.3,-24.24,0,28,8,23040.0,123.68,2.35,4289.96,47,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),27329.96
+CTO-3050,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,148,256,58.0,-20.63,0,16,4,11520.0,128.11,1.26,2866.79,86,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14386.79
+CTO-3051,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,90,192,46.7,-25.29,0,19,5,14400.0,109.6,2.95,3491.86,47,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),17891.86
+CTO-3052,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,106,192,55.1,-21.1,1,9,3,8640.0,165.2,0.88,1849.18,85,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10489.18
+CTO-3053,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,71,256,27.6,-21.21,1,10,3,8640.0,152.8,1.06,1379.97,86,Nominal (>= -23.0 dBm),Ociosa (< 45%),10019.97
+CTO-3054,Sul Integrado (PR/SC),FWA 5G,Fibra 1 Gbps + Wi-Fi 6,69,128,53.8,-24.51,1,10,3,8640.0,151.21,2.03,2541.6,63,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),11181.6
+CTO-3055,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,73,192,37.8,-22.26,1,7,2,5760.0,158.29,1.34,1858.07,91,Nominal (>= -23.0 dBm),Ociosa (< 45%),7618.07
+CTO-3056,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 600 Mbps,135,256,52.9,-18.96,1,9,3,8640.0,126.72,0.99,2032.34,86,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10672.34
+CTO-3057,Rio & Baixada (RJ),FTTH GPON,Fibra 300 Mbps,193,256,75.3,-21.74,0,14,4,11520.0,103.27,1.03,2463.49,77,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),13983.49
+CTO-3058,Minas Gerais (MG),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,189,256,73.7,-24.36,1,23,6,17280.0,155.2,2.16,7603.06,54,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),24883.06
+CTO-3059,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,167,192,87.2,-19.43,0,13,4,11520.0,131.84,1.55,4095.21,81,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),15615.21
+CTO-3060,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,208,256,81.1,-21.92,0,18,5,14400.0,136.93,1.53,5229.19,70,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),19629.19
+CTO-3061,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 300 Mbps,109,256,42.5,-19.32,0,11,3,8640.0,96.25,1.75,2203.16,68,Nominal (>= -23.0 dBm),Ociosa (< 45%),10843.16
+CTO-3062,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,133,256,52.1,-22.9,1,7,2,5760.0,151.9,1.18,2860.7,84,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),8620.7
+CTO-3063,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,181,256,70.8,-24.55,0,33,9,25920.0,116.63,2.38,6029.02,55,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),31949.02
+CTO-3064,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,91,256,35.6,-21.78,0,11,3,8640.0,117.38,1.83,2345.67,86,Nominal (>= -23.0 dBm),Ociosa (< 45%),10985.67
+CTO-3065,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,73,256,28.4,-28.53,0,23,10,28800.0,118.93,5.2,5417.5,25,Crítico (< -27.0 dBm),Ociosa (< 45%),34217.5
+CTO-3066,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,162,256,63.2,-22.06,0,13,4,11520.0,92.59,1.2,2159.94,83,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13679.94
+CTO-3067,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,166,256,64.8,-20.28,0,19,5,14400.0,120.78,1.52,3657.03,74,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),18057.03
+CTO-3068,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,112,192,58.3,-22.17,1,12,3,8640.0,150.56,1.09,2205.64,84,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10845.64
+CTO-3069,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,146,192,76.2,-20.46,1,9,3,8640.0,157.63,1.09,3010.23,92,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),11650.23
+CTO-3070,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,212,256,83.0,-24.48,0,38,11,31680.0,131.47,2.71,9063.86,58,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),40743.86
+CTO-3071,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,204,256,79.8,-21.71,0,15,4,11520.0,113.12,1.24,3433.78,83,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),14953.78
+CTO-3072,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,188,256,73.6,-22.24,0,14,4,11520.0,131.01,1.25,3694.48,77,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),15214.48
+CTO-3073,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,72,192,37.6,-21.8,0,8,2,5760.0,108.76,1.64,1541.09,72,Nominal (>= -23.0 dBm),Ociosa (< 45%),7301.09
+CTO-3074,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,121,256,47.4,-29.38,0,42,18,51840.0,104.37,4.52,6849.84,33,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),58689.84
+CTO-3075,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,149,192,77.8,-28.47,0,48,21,60480.0,133.94,5.58,13363.25,30,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),73843.25
+CTO-3076,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,134,192,70.0,-19.77,0,12,3,8640.0,125.72,1.53,3093.01,68,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11733.01
+CTO-3077,Rio & Baixada (RJ),FWA 5G,Fibra 300 Mbps,74,128,57.9,-27.75,0,29,13,37440.0,96.11,5.3,4523.32,30,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),41963.32
+CTO-3078,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,116,192,60.4,-20.09,0,12,3,8640.0,127.96,1.57,2796.49,71,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11436.49
+CTO-3079,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,223,256,87.2,-21.09,0,18,5,14400.0,120.58,1.12,3613.93,75,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),18013.93
+CTO-3080,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,188,256,73.5,-22.05,0,17,5,14400.0,126.33,1.57,4474.51,84,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),18874.51
+CTO-3081,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,128,192,66.9,-29.04,0,38,17,48960.0,122.81,5.55,10469.31,32,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),59429.31
+CTO-3082,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,188,256,73.3,-20.27,0,21,6,17280.0,126.56,1.34,3825.96,83,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),21105.96
+CTO-3083,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 300 Mbps,123,192,64.2,-21.15,0,12,3,8640.0,97.5,1.07,1539.84,78,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10179.84
+CTO-3084,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,128,192,66.7,-23.88,0,26,7,20160.0,139.53,2.85,6108.07,56,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),26268.07
+CTO-3085,Grande São Paulo (SP),FWA 5G,Fibra 300 Mbps,75,128,58.8,-21.18,0,9,3,8640.0,109.51,1.25,1231.99,71,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),9871.99
+CTO-3086,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,126,192,65.4,-29.76,0,43,19,54720.0,128.17,4.64,8992.0,35,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),63712.0
+CTO-3087,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,195,256,76.2,-20.72,1,12,3,8640.0,146.68,1.03,3535.28,86,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),12175.28
+CTO-3088,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,92,192,47.8,-27.23,0,30,13,37440.0,126.81,5.19,7265.91,31,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),44705.91
+CTO-3089,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,156,192,81.0,-19.28,1,7,2,5760.0,169.67,0.83,2636.26,81,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),8396.26
+CTO-3090,Minas Gerais (MG),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,86,256,33.5,-22.21,1,10,3,8640.0,154.44,1.3,2071.97,88,Nominal (>= -23.0 dBm),Ociosa (< 45%),10711.97
+CTO-3091,Grande São Paulo (SP),FWA 5G,Fibra 600 Mbps,97,128,76.0,-29.92,0,32,14,40320.0,135.73,5.42,8563.04,23,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),48883.04
+CTO-3092,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,143,192,74.3,-28.52,0,43,19,54720.0,107.77,4.54,8395.97,22,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),63115.97
+CTO-3093,Rio & Baixada (RJ),FTTH GPON,Fibra 300 Mbps,143,192,74.7,-20.17,0,17,5,14400.0,106.02,1.11,2019.43,68,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),16419.43
+CTO-3094,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,186,256,72.8,-25.4,0,31,9,25920.0,122.65,2.65,7254.5,55,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),33174.5
+CTO-3095,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 300 Mbps,169,192,88.2,-19.98,1,9,3,8640.0,104.32,1.09,2306.01,82,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),10946.01
+CTO-3096,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,131,192,68.4,-22.4,0,14,4,11520.0,113.02,1.37,2434.04,83,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13954.04
+CTO-3097,Rio & Baixada (RJ),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,200,256,78.2,-22.59,1,10,3,8640.0,151.0,1.1,3986.4,85,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),12626.4
+CTO-3098,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,67,192,35.0,-19.99,0,9,3,8640.0,131.75,1.61,1705.42,78,Nominal (>= -23.0 dBm),Ociosa (< 45%),10345.42
+CTO-3099,Grande São Paulo (SP),FWA 5G,Fibra 600 Mbps,72,128,56.4,-25.7,0,14,4,11520.0,128.73,2.37,2635.98,51,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),14155.98
+CTO-3100,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,112,192,58.5,-22.03,1,5,1,2880.0,145.25,1.17,2284.03,90,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),5164.03
+CTO-3101,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,166,256,64.7,-27.83,1,25,11,31680.0,93.84,3.66,6841.61,41,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),38521.61
+CTO-3102,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,149,256,58.2,-29.47,0,44,19,54720.0,121.09,5.37,11626.53,30,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),66346.53
+CTO-3103,Grande São Paulo (SP),FWA 5G,Fibra 300 Mbps,79,128,62.1,-19.29,0,13,4,11520.0,113.83,1.1,1187.02,78,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),12707.02
+CTO-3104,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,56,192,29.2,-27.59,0,21,9,25920.0,85.61,5.1,2934.03,34,Crítico (< -27.0 dBm),Ociosa (< 45%),28854.03
+CTO-3105,Sul Integrado (PR/SC),FWA 5G,Fibra 1 Gbps + Wi-Fi 6,93,128,72.6,-19.36,1,7,2,5760.0,147.85,0.99,1633.51,83,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7393.51
+CTO-3106,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,143,256,55.7,-22.15,0,13,4,11520.0,98.62,1.13,1912.32,80,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13432.32
+CTO-3107,Rio & Baixada (RJ),FTTH GPON,Fibra 300 Mbps,208,256,81.4,-21.29,1,13,4,11520.0,99.17,1.13,2797.07,84,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),14317.07
+CTO-3108,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,167,256,65.3,-23.4,1,15,4,11520.0,160.49,1.81,5821.36,62,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),17341.36
+CTO-3109,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,148,192,77.1,-24.61,0,27,8,23040.0,128.91,3.11,7120.16,53,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),30160.16
+CTO-3110,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,95,192,49.6,-20.11,1,9,3,8640.0,133.47,0.84,1278.11,88,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),9918.11
+CTO-3111,Rio & Baixada (RJ),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,171,256,66.7,-25.62,1,19,5,14400.0,150.94,1.85,5729.98,55,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),20129.98
+CTO-3112,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,121,256,47.2,-19.31,0,15,4,11520.0,138.58,1.24,2495.11,78,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14015.11
+CTO-3113,Rio & Baixada (RJ),FWA 5G,Fibra 600 Mbps,97,128,75.7,-21.53,0,14,4,11520.0,119.09,1.51,2093.17,71,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),13613.17
+CTO-3114,Minas Gerais (MG),FWA 5G,Fibra 300 Mbps,45,128,35.1,-21.84,0,10,3,8640.0,94.45,1.62,826.25,80,Nominal (>= -23.0 dBm),Ociosa (< 45%),9466.25
+CTO-3115,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,169,192,87.8,-21.62,0,14,4,11520.0,133.3,1.06,2865.52,69,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),14385.52
+CTO-3116,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,56,192,29.3,-27.56,1,9,4,11520.0,136.86,3.82,3513.25,33,Crítico (< -27.0 dBm),Ociosa (< 45%),15033.25
+CTO-3117,Sul Integrado (PR/SC),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,136,192,70.8,-24.84,1,13,4,11520.0,153.15,1.81,4523.93,53,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),16043.93
+CTO-3118,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,110,192,57.3,-21.78,0,14,4,11520.0,116.51,1.26,1937.79,76,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13457.79
+CTO-3119,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 600 Mbps,188,256,73.3,-21.38,1,14,4,11520.0,126.98,0.93,2664.14,84,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14184.14
+CTO-3120,Minas Gerais (MG),FTTH XGS-PON,Fibra 600 Mbps,61,192,31.7,-22.15,0,12,3,8640.0,119.79,1.65,1446.82,86,Nominal (>= -23.0 dBm),Ociosa (< 45%),10086.82
+CTO-3121,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,159,256,62.3,-23.82,0,29,8,23040.0,121.43,2.71,6278.76,47,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),29318.76
+CTO-3122,Minas Gerais (MG),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,141,256,55.0,-27.96,1,28,12,34560.0,149.84,3.12,7910.11,30,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),42470.11
+CTO-3123,Grande São Paulo (SP),FWA 5G,Fibra 600 Mbps,52,128,40.8,-23.41,0,13,4,11520.0,132.03,2.78,2290.35,55,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),13810.35
+CTO-3124,Rio & Baixada (RJ),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,131,256,51.3,-29.01,1,26,11,31680.0,152.8,3.16,7590.37,44,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),39270.37
+CTO-3125,Grande São Paulo (SP),FWA 5G,Fibra 600 Mbps,42,128,33.2,-19.8,0,7,2,5760.0,129.07,1.28,832.66,81,Nominal (>= -23.0 dBm),Ociosa (< 45%),6592.66
+CTO-3126,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,80,256,31.3,-28.92,0,24,11,31680.0,118.9,4.58,5227.8,25,Crítico (< -27.0 dBm),Ociosa (< 45%),36907.8
+CTO-3127,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,89,192,46.1,-21.39,0,7,2,5760.0,118.26,1.53,1932.42,78,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7692.42
+CTO-3128,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,225,256,87.9,-23.05,1,27,8,23040.0,160.5,2.27,9837.04,65,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),32877.04
+CTO-3129,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,120,256,46.9,-21.76,0,12,3,8640.0,135.39,1.12,2183.57,77,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10823.57
+CTO-3130,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,110,256,43.0,-28.33,0,34,15,43200.0,113.42,5.78,8653.49,25,Crítico (< -27.0 dBm),Ociosa (< 45%),51853.49
+CTO-3131,Grande São Paulo (SP),FWA 5G,Fibra 600 Mbps,99,128,77.6,-24.09,0,19,5,14400.0,126.78,2.77,4172.03,49,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),18572.03
+CTO-3132,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,79,192,41.1,-25.81,0,16,4,11520.0,89.03,3.08,2599.53,48,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),14119.53
+CTO-3133,Minas Gerais (MG),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,149,192,77.4,-21.92,1,13,4,11520.0,147.47,1.03,2715.87,75,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),14235.87
+CTO-3134,Rio & Baixada (RJ),FTTH GPON,Fibra 300 Mbps,127,192,66.4,-23.98,0,21,6,17280.0,107.13,2.62,4277.57,51,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),21557.57
+CTO-3135,Minas Gerais (MG),FTTH XGS-PON,Fibra 600 Mbps,228,256,88.9,-19.4,0,17,5,14400.0,125.02,1.31,4480.92,82,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),18880.92
+CTO-3136,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,92,192,47.7,-23.06,1,14,4,11520.0,169.3,1.98,3700.76,65,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),15220.76
+CTO-3137,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,65,192,34.1,-23.61,0,15,4,11520.0,107.86,3.43,2885.69,56,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),14405.69
+CTO-3138,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,214,256,83.4,-29.35,0,62,27,77760.0,93.6,4.47,10744.31,35,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),88504.31
+CTO-3139,Sul Integrado (PR/SC),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,61,192,31.7,-22.23,1,4,1,2880.0,154.42,1.34,1514.67,78,Nominal (>= -23.0 dBm),Ociosa (< 45%),4394.67
+CTO-3140,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,71,256,27.9,-19.51,0,7,2,5760.0,112.69,1.29,1238.55,71,Nominal (>= -23.0 dBm),Ociosa (< 45%),6998.55
+CTO-3141,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,48,192,25.0,-27.9,0,16,7,20160.0,98.61,5.18,2942.21,32,Crítico (< -27.0 dBm),Ociosa (< 45%),23102.21
+CTO-3142,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,144,192,75.2,-21.32,0,10,3,8640.0,116.4,1.43,2876.29,85,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),11516.29
+CTO-3143,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 300 Mbps,176,256,68.7,-20.16,0,14,4,11520.0,80.79,1.46,2491.18,78,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14011.18
+CTO-3144,Minas Gerais (MG),FTTH XGS-PON,Fibra 300 Mbps,177,256,69.0,-19.19,0,19,5,14400.0,92.84,1.16,2287.43,78,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),16687.43
+CTO-3145,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,222,256,86.7,-24.86,0,43,12,34560.0,120.06,2.4,7676.16,54,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),42236.16
+CTO-3146,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,109,256,42.4,-24.78,0,25,7,20160.0,105.63,3.06,4227.82,58,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),24387.82
+CTO-3147,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,115,192,59.7,-22.62,1,7,2,5760.0,160.87,0.86,1909.21,76,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7669.21
+CTO-3148,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,62,256,24.4,-22.23,0,7,2,5760.0,90.09,1.45,971.89,75,Nominal (>= -23.0 dBm),Ociosa (< 45%),6731.89
+CTO-3149,Rio & Baixada (RJ),FTTH GPON,Fibra 300 Mbps,100,192,51.9,-29.96,0,36,16,46080.0,104.33,5.54,6935.86,35,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),53015.86
+CTO-3150,Grande São Paulo (SP),FTTH XGS-PON,Fibra 600 Mbps,140,256,54.5,-22.73,0,16,4,11520.0,139.16,1.12,2618.43,82,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14138.43
+CTO-3151,Sul Integrado (PR/SC),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,100,192,52.3,-22.2,1,8,2,5760.0,150.94,0.84,1521.48,92,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7281.48
+CTO-3152,Nordeste Litoral (BA/PE),FWA 5G,Fibra 600 Mbps,105,128,81.7,-19.3,0,10,3,8640.0,109.28,1.54,2120.47,71,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),10760.47
+CTO-3153,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,148,192,77.0,-27.76,1,25,11,31680.0,165.64,4.09,12031.82,37,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),43711.82
+CTO-3154,Minas Gerais (MG),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,177,256,69.3,-21.23,1,11,3,8640.0,146.34,0.9,2797.44,86,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11437.44
+CTO-3155,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,160,256,62.5,-25.29,0,31,9,25920.0,110.59,3.14,6667.25,54,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),32587.25
+CTO-3156,Sul Integrado (PR/SC),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,193,256,75.4,-22.37,1,7,2,5760.0,157.34,0.86,3133.84,79,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),8893.84
+CTO-3157,Rio & Baixada (RJ),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,209,256,81.8,-21.49,1,16,4,11520.0,158.33,0.93,3692.95,89,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),15212.95
+CTO-3158,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,53,192,27.5,-23.89,1,9,3,8640.0,123.22,2.44,1912.18,64,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),10552.18
+CTO-3159,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,135,192,70.1,-20.25,0,14,4,11520.0,129.72,1.28,2689.87,80,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14209.87
+CTO-3160,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,210,256,82.1,-27.87,0,62,27,77760.0,121.08,4.68,14279.69,32,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),92039.69
+CTO-3161,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,132,192,68.5,-24.26,1,17,5,14400.0,166.36,2.17,5718.26,55,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),20118.26
+CTO-3162,Nordeste Litoral (BA/PE),FWA 5G,Fibra 600 Mbps,32,128,24.9,-28.64,0,15,7,20160.0,110.34,4.6,1949.05,28,Crítico (< -27.0 dBm),Ociosa (< 45%),22109.05
+CTO-3163,Grande São Paulo (SP),FTTH XGS-PON,Fibra 600 Mbps,161,192,84.1,-20.76,0,12,3,8640.0,135.23,1.38,3605.45,70,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),12245.45
+CTO-3164,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,161,256,63.0,-23.42,1,19,5,14400.0,166.26,1.92,6167.31,57,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),20567.31
+CTO-3165,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,122,192,63.4,-25.92,1,16,4,11520.0,100.4,1.79,2631.04,58,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),14151.04
+CTO-3166,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,52,192,27.1,-21.34,0,10,3,8640.0,130.3,1.42,1154.56,85,Nominal (>= -23.0 dBm),Ociosa (< 45%),9794.56
+CTO-3167,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,176,256,68.8,-23.41,0,31,9,25920.0,98.79,3.15,6572.3,54,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),32492.3
+CTO-3168,Sul Integrado (PR/SC),FWA 5G,Fibra 600 Mbps,90,128,70.0,-29.27,0,33,15,43200.0,125.05,4.22,5699.28,34,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),48899.28
+CTO-3169,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,45,192,23.3,-30.05,0,17,7,20160.0,121.82,5.75,3782.51,30,Crítico (< -27.0 dBm),Ociosa (< 45%),23942.51
+CTO-3170,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,125,192,64.9,-24.57,1,11,3,8640.0,110.22,1.8,2975.94,65,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),11615.94
+CTO-3171,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,142,256,55.6,-20.27,1,6,2,5760.0,158.42,0.93,2510.51,78,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),8270.51
+CTO-3172,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,57,192,29.5,-27.7,0,18,8,23040.0,122.97,4.97,4180.34,23,Crítico (< -27.0 dBm),Ociosa (< 45%),27220.34
+CTO-3173,Grande São Paulo (SP),FWA 5G,Fibra 600 Mbps,78,128,61.2,-21.89,0,8,2,5760.0,131.78,1.02,1258.13,76,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7018.13
+CTO-3174,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,166,192,86.6,-29.93,0,51,22,63360.0,109.02,4.99,10836.68,25,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),74196.68
+CTO-3175,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,49,192,25.4,-21.22,0,10,3,8640.0,130.57,1.53,1174.66,79,Nominal (>= -23.0 dBm),Ociosa (< 45%),9814.66
+CTO-3176,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,136,192,70.6,-25.63,0,24,7,20160.0,106.27,2.82,4890.8,60,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),25050.8
+CTO-3177,Rio & Baixada (RJ),FWA 5G,Fibra 600 Mbps,89,128,69.6,-27.87,0,33,15,43200.0,121.55,4.42,5737.84,24,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),48937.84
+CTO-3178,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,158,192,82.5,-28.7,0,46,20,57600.0,92.67,4.79,8416.14,29,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),66016.14
+CTO-3179,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 600 Mbps,100,192,52.1,-20.93,1,9,3,8640.0,106.23,0.92,1172.78,83,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),9812.78
+CTO-3180,Sul Integrado (PR/SC),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,165,192,86.0,-28.09,1,32,14,40320.0,159.55,3.81,12036.13,42,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),52356.13
+CTO-3181,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 300 Mbps,178,256,69.4,-20.64,1,13,4,11520.0,83.28,1.02,1814.44,75,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13334.44
+CTO-3182,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 300 Mbps,88,256,34.3,-20.8,1,8,2,5760.0,90.02,1.13,1074.19,86,Nominal (>= -23.0 dBm),Ociosa (< 45%),6834.19
+CTO-3183,Minas Gerais (MG),FTTH XGS-PON,Fibra 300 Mbps,175,256,68.4,-19.07,1,12,3,8640.0,97.93,0.82,1686.35,80,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10326.35
+CTO-3184,Rio & Baixada (RJ),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,122,256,47.6,-24.84,1,12,3,8640.0,157.66,2.14,4939.42,56,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),13579.42
+CTO-3185,Sul Integrado (PR/SC),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,174,256,67.9,-20.16,1,7,2,5760.0,154.92,1.1,3558.2,80,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),9318.2
+CTO-3186,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,147,256,57.6,-21.19,0,14,4,11520.0,125.79,1.58,3505.92,86,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),15025.92
+CTO-3187,Rio & Baixada (RJ),FTTH GPON,Fibra 300 Mbps,156,256,61.1,-20.06,0,12,3,8640.0,108.58,1.15,2337.51,72,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10977.51
+CTO-3188,Grande São Paulo (SP),FWA 5G,Fibra 300 Mbps,37,128,29.1,-24.04,0,9,3,8640.0,111.79,3.28,1628.02,50,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),10268.02
+CTO-3189,Sul Integrado (PR/SC),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,174,256,67.9,-26.7,1,17,5,14400.0,146.85,2.33,7144.31,64,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),21544.31
+CTO-3190,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,67,192,35.1,-23.86,0,18,5,14400.0,107.69,2.75,2381.03,56,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),16781.03
+CTO-3191,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,126,256,49.2,-29.86,0,43,19,54720.0,111.82,4.39,7422.25,31,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),62142.25
+CTO-3192,Grande São Paulo (SP),FWA 5G,Fibra 300 Mbps,69,128,54.2,-26.22,0,18,5,14400.0,110.82,2.61,2394.91,49,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),16794.91
+CTO-3193,Grande São Paulo (SP),FTTH XGS-PON,Fibra 300 Mbps,104,192,54.4,-22.86,0,13,4,11520.0,111.58,1.06,1476.07,86,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),12996.07
+CTO-3194,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,58,192,30.0,-22.14,0,5,1,2880.0,124.25,1.71,1478.77,79,Nominal (>= -23.0 dBm),Ociosa (< 45%),4358.77
+CTO-3195,Grande São Paulo (SP),FWA 5G,Fibra 300 Mbps,69,128,53.8,-28.85,0,20,9,25920.0,109.26,5.02,4541.46,33,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),30461.46
+CTO-3196,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,163,192,84.8,-24.27,1,19,5,14400.0,166.73,1.75,5707.17,53,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),20107.17
+CTO-3197,Minas Gerais (MG),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,141,256,55.2,-26.28,1,17,5,14400.0,152.03,2.01,5170.42,64,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),19570.42
+CTO-3198,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,128,256,50.0,-24.57,0,24,7,20160.0,111.9,2.93,5036.04,49,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),25196.04
+CTO-3199,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,216,256,84.5,-20.53,0,19,5,14400.0,135.91,1.28,4509.17,69,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),18909.17
+CTO-3200,Rio & Baixada (RJ),FTTH GPON,Fibra 300 Mbps,151,256,59.0,-29.34,0,47,21,60480.0,108.37,5.46,10721.61,28,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),71201.61
+CTO-3201,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 600 Mbps,71,192,37.2,-20.04,1,5,1,2880.0,124.24,1.13,1196.13,84,Nominal (>= -23.0 dBm),Ociosa (< 45%),4076.13
+CTO-3202,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,169,192,88.2,-20.84,0,15,4,11520.0,93.44,1.31,2482.4,84,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),14002.4
+CTO-3203,Minas Gerais (MG),FTTH XGS-PON,Fibra 300 Mbps,56,256,22.0,-21.05,0,7,2,5760.0,91.57,1.46,898.41,82,Nominal (>= -23.0 dBm),Ociosa (< 45%),6658.41
+CTO-3204,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,198,256,77.5,-19.36,0,19,5,14400.0,134.75,1.58,5058.62,72,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),19458.62
+CTO-3205,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,125,256,49.0,-26.65,1,18,5,14400.0,165.94,1.86,4629.73,63,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),19029.73
+CTO-3206,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,138,192,72.1,-25.21,1,16,4,11520.0,110.58,1.79,3277.86,60,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),14797.86
+CTO-3207,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,229,256,89.5,-29.86,0,71,31,89280.0,107.93,4.67,13850.83,25,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),103130.83
+CTO-3208,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,107,256,41.9,-19.47,0,14,4,11520.0,123.6,1.65,2618.59,71,Nominal (>= -23.0 dBm),Ociosa (< 45%),14138.59
+CTO-3209,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,97,192,50.7,-28.32,0,29,13,37440.0,131.01,4.3,6557.31,31,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),43997.31
+CTO-3210,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,122,192,63.4,-20.31,0,14,4,11520.0,124.63,1.38,2517.92,79,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14037.92
+CTO-3211,Sul Integrado (PR/SC),FWA 5G,Fibra 300 Mbps,77,128,59.9,-25.77,0,17,5,14400.0,98.9,3.13,2860.31,52,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),17260.31
+CTO-3212,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,99,192,51.7,-23.7,0,21,6,17280.0,114.36,2.91,3953.52,52,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),21233.52
+CTO-3213,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,42,192,22.1,-23.68,0,7,2,5760.0,111.97,3.16,1783.28,48,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),7543.28
+CTO-3214,Sul Integrado (PR/SC),FWA 5G,Fibra 600 Mbps,74,128,58.0,-20.32,0,13,4,11520.0,121.44,1.34,1445.04,81,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),12965.04
+CTO-3215,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,157,256,61.2,-27.93,0,52,23,66240.0,95.24,4.38,7859.13,38,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),74099.13
+CTO-3216,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 600 Mbps,96,192,50.0,-22.95,1,4,1,2880.0,123.81,0.83,1183.82,91,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),4063.82
+CTO-3217,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,174,256,67.9,-28.35,0,51,22,63360.0,133.43,4.89,13623.63,25,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),76983.63
+CTO-3218,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,136,256,53.0,-22.33,1,7,2,5760.0,158.32,0.89,2299.57,79,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),8059.57
+CTO-3219,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,125,192,65.0,-21.44,0,15,4,11520.0,88.27,1.55,2052.28,76,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13572.28
+CTO-3220,Rio & Baixada (RJ),FWA 5G,Fibra 600 Mbps,67,128,52.3,-23.65,1,11,3,8640.0,125.84,1.97,1993.15,60,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),10633.15
+CTO-3221,Rio & Baixada (RJ),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,169,192,88.0,-20.59,1,8,2,5760.0,158.73,1.13,3637.52,79,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),9397.52
+CTO-3222,Minas Gerais (MG),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,134,256,52.4,-23.53,1,18,5,14400.0,146.96,2.24,5293.38,54,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),19693.38
+CTO-3223,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 600 Mbps,88,256,34.2,-23.66,0,17,5,14400.0,119.38,2.95,3718.93,60,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),18118.93
+CTO-3224,Nordeste Litoral (BA/PE),FWA 5G,Fibra 600 Mbps,70,128,54.7,-29.91,0,24,11,31680.0,115.22,4.17,4035.93,23,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),35715.93
+CTO-3225,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,126,256,49.4,-19.1,1,8,2,5760.0,155.76,0.88,2072.48,82,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7832.48
+CTO-3226,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 600 Mbps,105,192,54.9,-18.74,0,12,3,8640.0,102.28,1.07,1378.94,69,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10018.94
+CTO-3227,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,93,192,48.4,-22.61,1,7,2,5760.0,167.39,0.77,1438.42,84,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7198.42
+CTO-3228,Minas Gerais (MG),FTTH XGS-PON,Fibra 600 Mbps,133,256,52.1,-20.7,1,7,2,5760.0,114.65,1.15,2104.29,83,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7864.29
+CTO-3229,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,130,192,67.7,-19.78,0,13,4,11520.0,122.9,1.44,2760.83,72,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14280.83
+CTO-3230,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,143,192,74.7,-21.6,1,13,4,11520.0,165.77,1.02,2901.51,91,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14421.51
+CTO-3231,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,96,192,49.8,-23.39,1,12,3,8640.0,139.46,1.75,2811.51,57,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),11451.51
+CTO-3232,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,126,192,65.4,-20.92,1,12,3,8640.0,161.42,1.0,2440.67,76,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11080.67
+CTO-3233,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 600 Mbps,78,192,40.4,-23.02,1,11,3,8640.0,105.74,2.51,2484.21,67,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),11124.21
+CTO-3234,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,108,192,56.3,-24.62,0,24,7,20160.0,100.63,2.82,3677.74,54,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),23837.74
+CTO-3235,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 300 Mbps,72,192,37.4,-23.56,1,9,3,8640.0,84.34,2.48,1807.17,62,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),10447.17
+CTO-3236,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,126,256,49.2,-26.59,1,17,5,14400.0,102.71,2.27,3525.25,66,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),17925.25
+CTO-3237,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 600 Mbps,94,256,36.9,-19.82,1,6,2,5760.0,126.27,1.13,1609.49,77,Nominal (>= -23.0 dBm),Ociosa (< 45%),7369.49
+CTO-3238,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,170,256,66.5,-27.79,0,49,22,63360.0,116.66,5.52,13136.85,30,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),76496.85
+CTO-3239,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,229,256,89.6,-24.78,1,21,6,17280.0,155.97,2.24,9600.76,58,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),26880.76
+CTO-3240,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,230,256,89.8,-25.99,1,20,6,17280.0,126.71,2.18,7623.89,58,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),24903.89
+CTO-3241,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 600 Mbps,171,192,89.1,-19.86,0,20,6,17280.0,117.69,1.53,3694.95,73,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),20974.95
+CTO-3242,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,165,256,64.6,-21.96,1,14,4,11520.0,149.51,0.83,2457.05,83,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13977.05
+CTO-3243,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,127,256,49.5,-22.67,0,15,4,11520.0,138.6,1.1,2323.49,85,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13843.49
+CTO-3244,Minas Gerais (MG),FTTH XGS-PON,Fibra 600 Mbps,154,256,60.2,-19.33,1,7,2,5760.0,119.16,0.91,2003.89,83,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7763.89
+CTO-3245,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,108,192,56.5,-26.4,0,25,7,20160.0,123.06,2.86,4561.29,51,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),24721.29
+CTO-3246,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,89,192,46.6,-24.2,0,21,6,17280.0,113.64,2.8,3398.29,52,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),20678.29
+CTO-3247,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,129,256,50.2,-26.77,0,24,7,20160.0,122.19,2.49,4709.84,50,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),24869.84
+CTO-3248,Rio & Baixada (RJ),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,169,256,65.9,-24.4,1,19,5,14400.0,153.38,2.31,7185.36,55,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),21585.36
+CTO-3249,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,156,256,60.9,-22.3,0,17,5,14400.0,129.99,1.58,3844.79,80,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),18244.79
+CTO-3250,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,104,256,40.8,-22.15,0,8,2,5760.0,128.29,1.64,2625.74,82,Nominal (>= -23.0 dBm),Ociosa (< 45%),8385.74
+CTO-3251,Minas Gerais (MG),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,149,192,77.5,-27.88,1,26,11,31680.0,152.3,3.67,9993.87,40,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),41673.87
+CTO-3252,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,118,192,61.7,-25.12,1,16,4,11520.0,144.52,2.23,4563.48,63,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),16083.48
+CTO-3253,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 600 Mbps,214,256,83.5,-21.51,1,10,3,8640.0,126.28,0.96,3113.16,78,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),11753.16
+CTO-3254,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,145,256,56.6,-25.55,0,27,8,23040.0,111.3,2.86,5538.73,47,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),28578.73
+CTO-3255,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,73,192,37.8,-27.34,1,15,7,20160.0,168.36,4.15,6120.56,38,Crítico (< -27.0 dBm),Ociosa (< 45%),26280.56
+CTO-3256,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 600 Mbps,104,192,54.1,-18.71,0,13,4,11520.0,122.26,1.43,2181.9,82,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13701.9
+CTO-3257,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,130,192,67.8,-23.91,0,29,8,23040.0,105.26,2.83,4647.02,52,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),27687.02
+CTO-3258,Grande São Paulo (SP),FWA 5G,Fibra 300 Mbps,51,128,39.8,-29.22,0,21,9,25920.0,104.65,5.58,3573.76,25,Crítico (< -27.0 dBm),Ociosa (< 45%),29493.76
+CTO-3259,Grande São Paulo (SP),FTTH XGS-PON,Fibra 600 Mbps,95,256,37.0,-21.56,1,9,3,8640.0,125.92,1.3,1866.13,75,Nominal (>= -23.0 dBm),Ociosa (< 45%),10506.13
+CTO-3260,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,140,192,72.9,-25.43,0,28,8,23040.0,119.3,3.08,6173.06,50,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),29213.06
+CTO-3261,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,147,256,57.6,-21.94,1,10,3,8640.0,156.93,0.95,2629.83,85,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11269.83
+CTO-3262,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,103,192,53.6,-19.27,1,8,2,5760.0,159.57,1.05,2070.9,89,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7830.9
+CTO-3263,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,222,256,86.9,-19.43,1,9,3,8640.0,147.98,1.14,4494.09,78,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),13134.09
+CTO-3264,Grande São Paulo (SP),FTTH XGS-PON,Fibra 600 Mbps,92,192,47.9,-22.41,0,12,3,8640.0,135.95,1.19,1786.06,75,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10426.06
+CTO-3265,Nordeste Litoral (BA/PE),FWA 5G,Fibra 300 Mbps,54,128,42.2,-27.81,0,21,9,25920.0,83.31,4.4,2375.33,25,Crítico (< -27.0 dBm),Ociosa (< 45%),28295.33
+CTO-3266,Grande São Paulo (SP),FTTH XGS-PON,Fibra 600 Mbps,179,256,70.1,-20.94,0,17,5,14400.0,139.45,1.51,4523.03,71,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),18923.03
+CTO-3267,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 300 Mbps,146,256,57.0,-22.3,1,12,3,8640.0,101.24,1.03,1826.94,76,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10466.94
+CTO-3268,Grande São Paulo (SP),FTTH XGS-PON,Fibra 600 Mbps,66,256,25.8,-21.89,0,10,3,8640.0,126.28,1.5,1500.21,80,Nominal (>= -23.0 dBm),Ociosa (< 45%),10140.21
+CTO-3269,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,128,256,49.9,-19.6,1,8,2,5760.0,156.28,1.06,2544.49,86,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),8304.49
+CTO-3270,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,199,256,77.7,-25.35,0,33,9,25920.0,111.65,2.44,6505.53,56,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),32425.53
+CTO-3271,Grande São Paulo (SP),FTTH XGS-PON,Fibra 300 Mbps,107,192,55.8,-23.54,0,18,5,14400.0,117.71,2.87,4337.71,48,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),18737.71
+CTO-3272,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,105,192,54.5,-24.2,0,20,6,17280.0,117.62,2.66,3942.15,50,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),21222.15
+CTO-3273,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,115,192,59.9,-19.68,0,12,3,8640.0,108.62,1.55,2323.38,68,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10963.38
+CTO-3274,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,165,192,85.7,-22.36,0,13,4,11520.0,96.66,1.3,2488.03,77,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),14008.03
+CTO-3275,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,207,256,81.0,-20.28,1,9,3,8640.0,147.31,1.07,3915.32,91,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),12555.32
+CTO-3276,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,60,192,31.5,-22.34,0,6,2,5760.0,125.21,1.57,1415.37,76,Nominal (>= -23.0 dBm),Ociosa (< 45%),7175.37
+CTO-3277,Rio & Baixada (RJ),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,143,192,74.7,-19.75,1,12,3,8640.0,156.3,1.08,2896.68,92,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11536.68
+CTO-3278,Minas Gerais (MG),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,193,256,75.2,-18.64,1,13,4,11520.0,145.41,1.11,3738.14,87,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),15258.14
+CTO-3279,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,129,192,67.1,-26.74,0,24,7,20160.0,88.47,2.99,4094.85,58,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),24254.85
+CTO-3280,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,165,192,85.8,-19.83,0,13,4,11520.0,92.5,1.07,1959.71,77,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),13479.71
+CTO-3281,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,175,256,68.5,-19.93,1,7,2,5760.0,155.91,0.9,2946.7,88,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),8706.7
+CTO-3282,Grande São Paulo (SP),FWA 5G,Fibra 600 Mbps,29,128,22.4,-26.33,0,5,1,2880.0,129.11,2.63,1181.67,57,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),4061.67
+CTO-3283,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,190,256,74.2,-19.65,0,17,5,14400.0,128.84,1.25,3671.94,74,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),18071.94
+CTO-3284,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,179,256,70.0,-24.55,0,30,8,23040.0,105.63,3.14,7124.45,48,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),30164.45
+CTO-3285,Minas Gerais (MG),FWA 5G,Fibra 600 Mbps,66,128,51.5,-26.32,0,14,4,11520.0,114.23,2.98,2696.01,60,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),14216.01
+CTO-3286,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,162,256,63.3,-27.81,0,54,24,69120.0,126.66,5.41,13320.88,28,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),82440.88
+CTO-3287,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,115,192,59.8,-22.48,0,12,3,8640.0,105.34,1.54,2238.69,80,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10878.69
+CTO-3288,Rio & Baixada (RJ),FTTH GPON,Fibra 300 Mbps,90,256,35.0,-20.22,0,13,4,11520.0,106.24,1.6,1835.83,82,Nominal (>= -23.0 dBm),Ociosa (< 45%),13355.83
+CTO-3289,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,49,192,25.4,-29.94,0,15,7,20160.0,124.32,4.52,3304.13,33,Crítico (< -27.0 dBm),Ociosa (< 45%),23464.13
+CTO-3290,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,158,192,82.1,-23.3,0,28,8,23040.0,138.87,2.57,6766.75,54,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),29806.75
+CTO-3291,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 300 Mbps,168,256,65.5,-23.14,1,22,6,17280.0,103.14,1.85,3846.71,53,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),21126.71
+CTO-3292,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,203,256,79.2,-27.67,0,61,27,77760.0,106.66,4.75,12341.63,37,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),90101.63
+CTO-3293,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,100,192,52.0,-22.01,0,12,3,8640.0,81.09,1.23,1196.89,71,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),9836.89
+CTO-3294,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,222,256,86.7,-21.19,1,16,4,11520.0,159.15,1.02,4324.55,89,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),15844.55
+CTO-3295,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 600 Mbps,172,256,67.1,-19.85,1,11,3,8640.0,115.37,0.89,2119.3,79,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10759.3
+CTO-3296,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,147,256,57.4,-24.34,0,27,8,23040.0,115.37,2.78,5657.65,53,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),28697.65
+CTO-3297,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,109,192,56.6,-18.68,1,8,2,5760.0,137.25,0.87,1561.85,86,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7321.85
+CTO-3298,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,148,256,57.7,-21.41,1,6,2,5760.0,150.46,0.93,2485.12,82,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),8245.12
+CTO-3299,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,119,192,62.1,-20.16,0,9,3,8640.0,123.04,1.6,2811.22,78,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11451.22
+CTO-3300,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,199,256,77.6,-24.94,0,33,9,25920.0,93.98,2.91,6530.75,56,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),32450.75
+CTO-3301,Sul Integrado (PR/SC),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,169,192,87.8,-27.9,1,32,14,40320.0,159.62,3.49,11297.46,44,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),51617.46
+CTO-3302,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,88,256,34.2,-21.16,0,12,3,8640.0,107.0,1.61,1819.17,72,Nominal (>= -23.0 dBm),Ociosa (< 45%),10459.17
+CTO-3303,Minas Gerais (MG),FWA 5G,Fibra 600 Mbps,90,128,70.1,-28.93,0,28,12,34560.0,117.07,5.47,6916.03,32,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),41476.03
+CTO-3304,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,126,192,65.7,-20.01,0,11,3,8640.0,117.91,1.48,2638.54,69,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11278.54
+CTO-3305,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 600 Mbps,158,192,82.4,-19.33,0,17,5,14400.0,103.65,1.51,2967.46,82,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),17367.46
+CTO-3306,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 600 Mbps,214,256,83.4,-20.48,0,23,6,17280.0,123.26,1.56,4937.89,85,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),22217.89
+CTO-3307,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,113,192,58.9,-19.68,0,11,3,8640.0,129.89,1.39,2448.22,75,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11088.22
+CTO-3308,Minas Gerais (MG),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,109,256,42.4,-19.25,1,7,2,5760.0,143.87,1.43,2691.0,76,Nominal (>= -23.0 dBm),Ociosa (< 45%),8451.0
+CTO-3309,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,122,192,63.4,-29.07,1,25,11,31680.0,164.08,3.83,9200.16,37,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),40880.16
+CTO-3310,Grande São Paulo (SP),FWA 5G,Fibra 300 Mbps,104,128,81.2,-22.39,0,15,4,11520.0,109.59,1.5,2051.52,83,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),13571.52
+CTO-3311,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,227,256,88.5,-20.85,1,16,4,11520.0,150.29,1.12,4585.17,81,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),16105.17
+CTO-3312,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 600 Mbps,197,256,77.0,-20.33,0,17,5,14400.0,118.07,1.55,4326.32,77,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),18726.32
+CTO-3313,Grande São Paulo (SP),FWA 5G,Fibra 600 Mbps,68,128,53.1,-23.66,0,12,3,8640.0,129.73,3.09,3271.06,57,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),11911.06
+CTO-3314,Rio & Baixada (RJ),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,138,192,71.8,-20.65,1,9,3,8640.0,148.77,1.09,2685.36,78,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11325.36
+CTO-3315,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 600 Mbps,98,192,51.2,-20.78,1,6,2,5760.0,123.17,0.84,1216.72,86,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),6976.72
+CTO-3316,Rio & Baixada (RJ),FWA 5G,Fibra 600 Mbps,103,128,80.7,-22.33,0,14,4,11520.0,129.24,1.37,2188.45,76,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),13708.45
+CTO-3317,Rio & Baixada (RJ),FWA 5G,Fibra 600 Mbps,75,128,58.4,-20.95,0,6,2,5760.0,127.98,1.23,1416.74,71,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7176.74
+CTO-3318,Sul Integrado (PR/SC),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,63,192,32.6,-28.31,1,14,6,17280.0,159.16,3.76,4524.22,42,Crítico (< -27.0 dBm),Ociosa (< 45%),21804.22
+CTO-3319,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,220,256,86.0,-20.24,0,23,6,17280.0,123.88,1.41,4611.31,74,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),21891.31
+CTO-3320,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,104,192,54.0,-19.69,0,15,4,11520.0,89.81,1.22,1367.41,85,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),12887.41
+CTO-3321,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 600 Mbps,74,192,38.8,-22.14,1,8,2,5760.0,111.21,1.1,1086.3,85,Nominal (>= -23.0 dBm),Ociosa (< 45%),6846.3
+CTO-3322,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,191,256,74.5,-19.38,0,21,6,17280.0,114.94,1.21,3187.65,77,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),20467.65
+CTO-3323,Rio & Baixada (RJ),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,165,256,64.5,-28.6,1,25,11,31680.0,152.15,3.31,9971.61,36,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),41651.61
+CTO-3324,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,103,192,53.7,-26.41,0,20,6,17280.0,119.32,2.69,3967.2,57,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),21247.2
+CTO-3325,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,121,256,47.3,-22.12,0,9,3,8640.0,113.05,1.45,2380.15,83,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11020.15
+CTO-3326,Minas Gerais (MG),FTTH XGS-PON,Fibra 300 Mbps,123,192,63.9,-21.75,0,17,5,14400.0,96.37,1.09,1550.44,80,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),15950.44
+CTO-3327,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,191,256,74.6,-21.45,0,21,6,17280.0,119.09,1.49,4067.02,82,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),21347.02
+CTO-3328,Minas Gerais (MG),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,137,192,71.3,-22.44,1,5,1,2880.0,155.81,1.05,2689.59,83,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),5569.59
+CTO-3329,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,102,192,52.9,-26.36,0,17,5,14400.0,91.52,2.88,3226.19,56,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),17626.19
+CTO-3330,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,126,192,65.8,-23.49,1,14,4,11520.0,161.28,1.84,4486.94,63,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),16006.94
+CTO-3331,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,159,256,62.3,-19.89,0,14,4,11520.0,105.23,1.29,2590.05,82,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14110.05
+CTO-3332,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,101,256,39.4,-19.32,0,14,4,11520.0,137.64,1.48,2468.93,75,Nominal (>= -23.0 dBm),Ociosa (< 45%),13988.93
+CTO-3333,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,150,192,78.1,-21.26,0,12,3,8640.0,105.03,1.09,2060.69,77,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),10700.69
+CTO-3334,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,153,256,59.6,-19.5,0,17,5,14400.0,104.81,1.14,2193.72,76,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),16593.72
+CTO-3335,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,179,256,69.8,-19.54,0,17,5,14400.0,134.76,1.03,2981.48,76,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),17381.48
+CTO-3336,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,166,192,86.6,-22.08,0,15,4,11520.0,100.49,1.07,2141.88,80,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),13661.88
+CTO-3337,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,178,256,69.7,-25.35,1,16,4,11520.0,166.34,1.83,6502.03,63,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),18022.03
+CTO-3338,Sul Integrado (PR/SC),FWA 5G,Fibra 600 Mbps,94,128,73.1,-20.07,0,15,4,11520.0,119.7,1.5,2025.32,85,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13545.32
+CTO-3339,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,94,192,49.2,-20.46,0,12,3,8640.0,106.44,1.33,1596.86,71,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10236.86
+CTO-3340,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,103,192,53.8,-21.83,0,11,3,8640.0,106.49,1.27,1671.59,78,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10311.59
+CTO-3341,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,97,192,50.4,-19.82,1,7,2,5760.0,162.62,1.04,1968.61,76,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7728.61
+CTO-3342,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,204,256,79.7,-26.15,0,41,11,31680.0,109.93,2.39,6431.7,47,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),38111.7
+CTO-3343,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,212,256,82.8,-21.42,0,22,6,17280.0,105.62,1.1,2955.67,79,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),20235.67
+CTO-3344,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,104,192,54.2,-28.33,0,36,16,46080.0,122.67,5.59,8557.85,32,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),54637.85
+CTO-3345,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 300 Mbps,107,192,55.6,-23.7,0,23,6,17280.0,103.37,2.42,3212.0,58,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),20492.0
+CTO-3346,Sul Integrado (PR/SC),FWA 5G,Fibra 600 Mbps,56,128,43.9,-20.55,0,11,3,8640.0,119.59,1.62,1301.9,76,Nominal (>= -23.0 dBm),Ociosa (< 45%),9941.9
+CTO-3347,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,79,192,41.1,-26.59,0,15,4,11520.0,86.6,3.16,2594.26,47,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),14114.26
+CTO-3348,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,141,192,73.4,-29.19,0,46,20,57600.0,108.6,4.92,9040.56,28,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),66640.56
+CTO-3349,Minas Gerais (MG),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,146,192,76.2,-18.99,1,9,3,8640.0,145.19,0.99,2518.29,76,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),11158.29
+CTO-3350,Grande São Paulo (SP),FWA 5G,Fibra 600 Mbps,110,128,85.8,-25.01,1,14,4,11520.0,126.04,2.0,3327.46,56,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),14847.46
+CTO-3351,Minas Gerais (MG),FTTH XGS-PON,Fibra 600 Mbps,113,192,59.0,-18.59,0,16,4,11520.0,116.65,1.2,1898.13,81,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13418.13
+CTO-3352,Grande São Paulo (SP),FTTH XGS-PON,Fibra 300 Mbps,192,256,75.0,-19.09,0,22,6,17280.0,107.49,1.32,3269.07,82,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),20549.07
+CTO-3353,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,136,192,70.6,-22.24,0,14,4,11520.0,119.91,1.3,2544.01,84,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14064.01
+CTO-3354,Minas Gerais (MG),FWA 5G,Fibra 600 Mbps,76,128,59.5,-22.21,0,10,3,8640.0,112.77,1.44,1480.99,82,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10120.99
+CTO-3355,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 600 Mbps,220,256,85.9,-22.31,0,23,6,17280.0,121.69,1.44,4626.17,76,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),21906.17
+CTO-3356,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,129,256,50.2,-25.3,1,19,5,14400.0,90.53,2.0,2802.81,57,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),17202.81
+CTO-3357,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,198,256,77.3,-22.73,0,20,6,17280.0,124.88,1.14,3382.55,75,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),20662.55
+CTO-3358,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,200,256,78.0,-28.09,0,58,26,74880.0,123.85,5.37,15961.79,30,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),90841.79
+CTO-3359,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,51,192,26.4,-28.78,0,17,7,20160.0,94.62,5.27,3051.72,38,Crítico (< -27.0 dBm),Ociosa (< 45%),23211.72
+CTO-3360,Minas Gerais (MG),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,132,192,68.8,-21.36,1,12,3,8640.0,143.96,0.92,2097.9,89,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10737.9
+CTO-3361,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,93,256,36.4,-19.51,0,13,4,11520.0,93.31,1.84,1916.06,72,Nominal (>= -23.0 dBm),Ociosa (< 45%),13436.06
+CTO-3362,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,211,256,82.4,-25.86,0,41,11,31680.0,134.08,2.97,10082.87,50,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),41762.87
+CTO-3363,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,205,256,79.9,-20.14,0,20,6,17280.0,135.41,1.31,4363.72,84,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),21643.72
+CTO-3364,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,174,256,68.0,-25.65,1,18,5,14400.0,163.34,1.78,6070.76,65,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),20470.76
+CTO-3365,Minas Gerais (MG),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,153,192,79.8,-23.62,1,16,4,11520.0,153.19,1.81,5090.75,53,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),16610.75
+CTO-3366,Rio & Baixada (RJ),FWA 5G,Fibra 300 Mbps,74,128,57.8,-24.12,0,19,5,14400.0,108.45,2.89,2783.17,52,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),17183.17
+CTO-3367,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,58,192,30.0,-29.06,1,11,5,14400.0,121.26,3.95,3333.68,29,Crítico (< -27.0 dBm),Ociosa (< 45%),17733.68
+CTO-3368,Sul Integrado (PR/SC),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,215,256,84.1,-19.67,1,14,4,11520.0,155.56,1.0,4013.45,87,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),15533.45
+CTO-3369,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,154,256,60.0,-19.77,1,12,3,8640.0,151.12,1.02,2848.55,92,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11488.55
+CTO-3370,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 600 Mbps,83,192,43.2,-19.89,1,10,3,8640.0,111.03,1.37,1515.03,89,Nominal (>= -23.0 dBm),Ociosa (< 45%),10155.03
+CTO-3371,Sul Integrado (PR/SC),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,91,256,35.7,-29.13,1,16,7,20160.0,151.49,3.72,6153.89,32,Crítico (< -27.0 dBm),Ociosa (< 45%),26313.89
+CTO-3372,Grande São Paulo (SP),FTTH XGS-PON,Fibra 600 Mbps,208,256,81.1,-19.92,0,21,6,17280.0,125.99,1.58,4968.64,76,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),22248.64
+CTO-3373,Rio & Baixada (RJ),FWA 5G,Fibra 600 Mbps,109,128,85.0,-21.67,0,9,3,8640.0,131.28,1.53,2627.23,84,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),11267.23
+CTO-3374,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,121,192,63.0,-20.43,0,10,3,8640.0,130.06,1.22,2303.93,78,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10943.93
+CTO-3375,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,230,256,89.8,-28.91,0,69,30,86400.0,129.97,5.52,19801.19,35,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),106201.19
+CTO-3376,Grande São Paulo (SP),FWA 5G,Fibra 600 Mbps,67,128,52.7,-20.34,1,4,1,2880.0,139.87,1.17,1315.73,87,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),4195.73
+CTO-3377,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,132,192,68.8,-20.08,0,17,5,14400.0,84.34,1.17,1563.06,72,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),15963.06
+CTO-3378,Rio & Baixada (RJ),FTTH GPON,Fibra 300 Mbps,71,192,36.8,-26.07,0,19,5,14400.0,102.32,3.37,2937.85,59,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),17337.85
+CTO-3379,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,156,192,81.1,-30.04,0,45,20,57600.0,129.82,5.03,12224.06,37,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),69824.06
+CTO-3380,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,220,256,86.0,-24.39,0,43,12,34560.0,98.16,3.08,7981.59,51,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),42541.59
+CTO-3381,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,150,192,78.2,-24.82,0,29,8,23040.0,96.21,2.78,4814.35,58,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),27854.35
+CTO-3382,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,188,256,73.6,-23.95,1,22,6,17280.0,141.22,2.06,6563.0,54,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),23843.0
+CTO-3383,Sul Integrado (PR/SC),FWA 5G,Fibra 600 Mbps,45,128,35.2,-24.81,0,15,4,11520.0,117.73,2.6,1652.93,53,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),13172.93
+CTO-3384,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,60,192,31.1,-23.56,0,15,4,11520.0,123.81,3.14,2799.1,58,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),14319.1
+CTO-3385,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 600 Mbps,131,192,68.4,-22.62,0,10,3,8640.0,122.23,1.04,1998.31,79,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10638.31
+CTO-3386,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,120,256,46.9,-28.75,1,18,8,23040.0,141.37,3.52,7165.76,29,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),30205.76
+CTO-3387,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,131,192,68.1,-24.25,0,26,7,20160.0,95.8,2.57,3870.36,56,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),24030.36
+CTO-3388,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,69,256,26.8,-22.15,1,10,3,8640.0,135.16,1.27,1421.29,91,Nominal (>= -23.0 dBm),Ociosa (< 45%),10061.29
+CTO-3389,Grande São Paulo (SP),FTTH XGS-PON,Fibra 300 Mbps,148,192,77.2,-22.63,0,15,4,11520.0,113.86,1.2,2426.58,78,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),13946.58
+CTO-3390,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,207,256,81.0,-29.81,1,34,15,43200.0,134.09,3.42,11391.32,34,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),54591.32
+CTO-3391,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,121,192,63.2,-29.13,0,35,15,43200.0,95.81,4.56,6343.7,34,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),49543.7
+CTO-3392,Grande São Paulo (SP),FWA 5G,Fibra 300 Mbps,89,128,69.3,-28.95,0,33,15,43200.0,113.88,4.53,5509.56,24,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),48709.56
+CTO-3393,Minas Gerais (MG),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,122,256,47.5,-19.57,1,7,2,5760.0,152.62,0.85,1899.2,89,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7659.2
+CTO-3394,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,66,256,25.9,-20.26,1,8,2,5760.0,147.23,1.29,1504.22,92,Nominal (>= -23.0 dBm),Ociosa (< 45%),7264.22
+CTO-3395,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,171,256,66.9,-25.54,0,34,10,28800.0,115.83,2.62,6227.3,53,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),35027.3
+CTO-3396,Rio & Baixada (RJ),FWA 5G,Fibra 1 Gbps + Wi-Fi 6,73,128,57.2,-21.54,1,5,1,2880.0,158.04,1.06,1467.5,81,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),4347.5
+CTO-3397,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,121,256,47.4,-21.98,0,9,3,8640.0,120.65,1.16,2032.13,77,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10672.13
+CTO-3398,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 600 Mbps,147,192,76.4,-18.63,0,14,4,11520.0,128.59,1.28,2903.46,83,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),14423.46
+CTO-3399,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,167,256,65.1,-23.27,1,17,5,14400.0,158.1,2.03,6431.7,59,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),20831.7
+CTO-3400,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,165,256,64.3,-23.96,0,33,9,25920.0,126.31,2.9,7252.72,55,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),33172.72
+CTO-3401,Rio & Baixada (RJ),FTTH GPON,Fibra 300 Mbps,73,256,28.5,-22.1,0,12,3,8640.0,103.72,1.47,1335.62,81,Nominal (>= -23.0 dBm),Ociosa (< 45%),9975.62
+CTO-3402,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,178,256,69.7,-23.64,1,17,5,14400.0,142.19,2.34,7107.0,66,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),21507.0
+CTO-3403,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 300 Mbps,167,256,65.3,-21.98,0,16,4,11520.0,107.89,1.32,2853.99,83,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14373.99
+CTO-3404,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,68,256,26.5,-27.87,0,20,9,25920.0,112.0,5.68,5191.07,33,Crítico (< -27.0 dBm),Ociosa (< 45%),31111.07
+CTO-3405,Nordeste Litoral (BA/PE),FWA 5G,Fibra 1 Gbps + Wi-Fi 6,37,128,29.0,-24.34,1,5,1,2880.0,143.22,2.21,1405.33,58,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),4285.33
+CTO-3406,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,46,192,23.8,-19.55,0,9,3,8640.0,112.32,1.8,1116.01,73,Nominal (>= -23.0 dBm),Ociosa (< 45%),9756.01
+CTO-3407,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,65,256,25.5,-20.82,0,11,3,8640.0,129.88,1.54,1560.12,81,Nominal (>= -23.0 dBm),Ociosa (< 45%),10200.12
+CTO-3408,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,80,256,31.2,-23.49,1,13,4,11520.0,159.26,2.3,3516.46,64,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),15036.46
+CTO-3409,Grande São Paulo (SP),FTTH XGS-PON,Fibra 600 Mbps,168,256,65.8,-22.6,0,13,4,11520.0,128.6,1.15,2981.46,76,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14501.46
+CTO-3410,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,60,256,23.3,-28.14,0,22,10,28800.0,82.22,4.9,2900.72,28,Crítico (< -27.0 dBm),Ociosa (< 45%),31700.72
+CTO-3411,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,132,192,69.0,-21.68,0,13,4,11520.0,102.11,1.21,1957.08,70,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13477.08
+CTO-3412,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,112,192,58.3,-21.22,0,16,4,11520.0,96.19,1.52,1965.05,81,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13485.05
+CTO-3413,Grande São Paulo (SP),FWA 5G,Fibra 600 Mbps,107,128,83.8,-25.2,0,23,6,17280.0,133.89,3.19,5484.08,51,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),22764.08
+CTO-3414,Nordeste Litoral (BA/PE),FWA 5G,Fibra 600 Mbps,81,128,63.4,-28.49,0,31,14,40320.0,113.07,4.47,4912.71,35,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),45232.71
+CTO-3415,Grande São Paulo (SP),FWA 5G,Fibra 1 Gbps + Wi-Fi 6,95,128,74.1,-22.41,1,5,1,2880.0,168.94,0.97,1868.14,79,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),4748.14
+CTO-3416,Grande São Paulo (SP),FWA 5G,Fibra 600 Mbps,73,128,57.0,-25.81,0,16,4,11520.0,131.74,2.91,3358.26,59,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),14878.26
+CTO-3417,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,51,192,26.6,-22.69,1,8,2,5760.0,165.95,1.27,1289.83,80,Nominal (>= -23.0 dBm),Ociosa (< 45%),7049.83
+CTO-3418,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 600 Mbps,48,192,24.8,-20.98,1,5,1,2880.0,118.66,1.06,724.49,76,Nominal (>= -23.0 dBm),Ociosa (< 45%),3604.49
+CTO-3419,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,78,256,30.4,-20.44,0,11,3,8640.0,133.38,1.36,1697.87,71,Nominal (>= -23.0 dBm),Ociosa (< 45%),10337.87
+CTO-3420,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,169,256,66.2,-26.3,0,32,9,25920.0,80.21,3.11,5058.91,48,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),30978.91
+CTO-3421,Minas Gerais (MG),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,226,256,88.3,-20.41,1,16,4,11520.0,148.95,0.83,3352.8,79,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),14872.8
+CTO-3422,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,197,256,77.1,-26.43,0,34,10,28800.0,133.53,2.65,8365.12,50,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),37165.12
+CTO-3423,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,172,192,89.8,-29.8,0,57,25,72000.0,114.2,5.01,11809.01,37,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),83809.01
+CTO-3424,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,113,192,59.0,-25.28,0,22,6,17280.0,134.99,2.5,4576.16,49,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),21856.16
+CTO-3425,Minas Gerais (MG),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,155,192,80.7,-22.05,1,10,3,8640.0,146.92,1.14,3115.29,92,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),11755.29
+CTO-3426,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,79,192,41.3,-19.21,1,7,2,5760.0,145.98,1.43,1978.96,85,Nominal (>= -23.0 dBm),Ociosa (< 45%),7738.96
+CTO-3427,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,187,256,72.9,-20.77,1,9,3,8640.0,157.52,0.96,3393.36,84,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),12033.36
+CTO-3428,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,172,192,89.4,-27.21,1,33,15,43200.0,145.52,3.68,11053.0,40,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),54253.0
+CTO-3429,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,54,192,28.1,-28.76,0,23,10,28800.0,116.81,5.18,3920.89,28,Crítico (< -27.0 dBm),Ociosa (< 45%),32720.89
+CTO-3430,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,219,256,85.5,-20.75,0,24,7,20160.0,98.45,1.04,2690.76,76,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),22850.76
+CTO-3431,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 300 Mbps,199,256,77.9,-19.33,0,22,6,17280.0,83.52,1.27,2532.96,77,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),19812.96
+CTO-3432,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,99,192,51.6,-28.39,0,34,15,43200.0,100.01,5.25,6237.62,22,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),49437.62
+CTO-3433,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,147,192,76.8,-22.12,1,9,3,8640.0,103.56,0.93,1698.92,90,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),10338.92
+CTO-3434,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,84,256,32.7,-21.58,1,10,3,8640.0,120.9,1.43,1742.7,90,Nominal (>= -23.0 dBm),Ociosa (< 45%),10382.7
+CTO-3435,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,67,256,26.1,-19.91,1,4,1,2880.0,156.84,1.33,1677.12,88,Nominal (>= -23.0 dBm),Ociosa (< 45%),4557.12
+CTO-3436,Grande São Paulo (SP),FTTH XGS-PON,Fibra 300 Mbps,62,256,24.1,-20.33,0,11,3,8640.0,109.54,1.84,1499.56,78,Nominal (>= -23.0 dBm),Ociosa (< 45%),10139.56
+CTO-3437,Grande São Paulo (SP),FWA 5G,Fibra 1 Gbps + Wi-Fi 6,65,128,50.6,-23.55,1,10,3,8640.0,159.55,2.23,2775.21,61,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),11415.21
+CTO-3438,Minas Gerais (MG),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,100,192,51.9,-23.11,1,14,4,11520.0,146.45,1.9,3339.06,58,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),14859.06
+CTO-3439,Sul Integrado (PR/SC),FWA 5G,Fibra 600 Mbps,45,128,35.5,-21.44,0,6,2,5760.0,118.18,1.71,1091.27,77,Nominal (>= -23.0 dBm),Ociosa (< 45%),6851.27
+CTO-3440,Minas Gerais (MG),FTTH XGS-PON,Fibra 300 Mbps,173,256,67.7,-20.97,0,15,4,11520.0,99.12,1.4,2880.82,86,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14400.82
+CTO-3441,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,59,256,22.9,-25.26,1,5,1,2880.0,139.27,2.31,2277.73,66,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),5157.73
+CTO-3442,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,90,256,35.2,-23.68,1,11,3,8640.0,159.69,2.19,3776.99,55,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),12416.99
+CTO-3443,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,180,256,70.3,-23.14,1,19,5,14400.0,153.65,1.75,5807.97,57,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),20207.97
+CTO-3444,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,212,256,82.8,-20.95,1,10,3,8640.0,162.8,0.87,3603.22,79,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),12243.22
+CTO-3445,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,112,192,58.3,-26.0,1,12,3,8640.0,137.04,2.24,4125.67,53,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),12765.67
+CTO-3446,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 300 Mbps,132,192,68.8,-19.95,1,10,3,8640.0,107.28,0.82,1393.44,77,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10033.44
+CTO-3447,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 600 Mbps,131,256,51.2,-23.75,0,24,7,20160.0,103.73,2.48,4043.98,47,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),24203.98
+CTO-3448,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,44,192,23.0,-26.54,0,14,4,11520.0,124.27,2.9,1902.82,56,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),13422.82
+CTO-3449,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,103,192,53.7,-26.37,0,18,5,14400.0,113.77,2.49,3501.43,55,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),17901.43
+CTO-3450,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,97,192,50.5,-22.76,1,8,2,5760.0,99.6,0.97,1124.56,90,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),6884.56
+CTO-3451,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,106,192,55.0,-21.02,0,9,3,8640.0,109.14,1.11,1540.97,82,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10180.97
+CTO-3452,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,209,256,81.5,-21.74,1,12,3,8640.0,136.71,1.17,4011.56,82,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),12651.56
+CTO-3453,Sul Integrado (PR/SC),FTTH XGS-PON,Fibra 300 Mbps,130,256,50.7,-23.59,0,26,7,20160.0,93.98,2.53,3709.2,52,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),23869.2
+CTO-3454,Grande São Paulo (SP),FTTH XGS-PON,Fibra 300 Mbps,187,256,73.0,-19.14,0,19,5,14400.0,117.65,1.22,3220.88,80,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),17620.88
+CTO-3455,Grande São Paulo (SP),FWA 5G,Fibra 300 Mbps,101,128,78.8,-27.73,0,32,14,40320.0,112.39,4.59,6252.35,27,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),46572.35
+CTO-3456,Grande São Paulo (SP),FWA 5G,Fibra 600 Mbps,101,128,79.0,-24.79,1,13,4,11520.0,131.53,2.0,3188.29,61,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),14708.29
+CTO-3457,Nordeste Litoral (BA/PE),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,56,192,29.3,-27.36,1,10,4,11520.0,139.51,3.75,3515.65,41,Crítico (< -27.0 dBm),Ociosa (< 45%),15035.65
+CTO-3458,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,70,192,36.7,-26.32,0,15,4,11520.0,118.47,2.63,2617.24,49,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),14137.24
+CTO-3459,Sul Integrado (PR/SC),FTTH GPON,Fibra 600 Mbps,81,256,31.7,-27.43,0,26,11,31680.0,118.33,5.32,6118.89,35,Crítico (< -27.0 dBm),Ociosa (< 45%),37798.89
+CTO-3460,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,98,256,38.2,-25.52,0,21,6,17280.0,120.63,2.9,4113.97,51,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),21393.97
+CTO-3461,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,197,256,76.8,-19.32,0,18,5,14400.0,97.1,1.57,3603.85,83,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),18003.85
+CTO-3462,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,118,192,61.7,-25.28,0,26,7,20160.0,114.92,2.46,4003.08,52,Degradado (-23.1 a -27.0 dBm),Maturação (45% - 74.9%),24163.08
+CTO-3463,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,168,256,65.8,-20.12,1,10,3,8640.0,141.12,0.81,2304.43,84,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10944.43
+CTO-3464,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,98,192,51.0,-21.78,1,6,2,5760.0,156.32,0.8,1470.66,78,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7230.66
+CTO-3465,Minas Gerais (MG),FWA 5G,Fibra 600 Mbps,52,128,40.7,-20.09,0,6,2,5760.0,123.31,1.27,977.21,79,Nominal (>= -23.0 dBm),Ociosa (< 45%),6737.21
+CTO-3466,Sul Integrado (PR/SC),FTTH GPON,Fibra 300 Mbps,139,256,54.2,-28.59,0,40,18,51840.0,94.86,4.24,6708.8,30,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),58548.8
+CTO-3467,Minas Gerais (MG),FWA 5G,Fibra 300 Mbps,97,128,75.9,-26.27,0,20,6,17280.0,99.57,2.52,2920.67,56,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),20200.67
+CTO-3468,Nordeste Litoral (BA/PE),FTTH XGS-PON,Fibra 300 Mbps,76,192,39.6,-22.87,1,9,3,8640.0,89.92,1.43,1172.7,89,Nominal (>= -23.0 dBm),Ociosa (< 45%),9812.7
+CTO-3469,Grande São Paulo (SP),FTTH GPON,Fibra 300 Mbps,228,256,88.9,-23.65,0,44,12,34560.0,107.75,2.8,8254.51,47,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),42814.51
+CTO-3470,Minas Gerais (MG),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,146,192,76.1,-20.84,1,9,3,8640.0,144.64,0.82,2077.96,85,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),10717.96
+CTO-3471,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 600 Mbps,138,256,54.0,-20.55,0,12,3,8640.0,120.89,1.59,3183.08,71,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11823.08
+CTO-3472,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 300 Mbps,89,192,46.6,-20.47,1,10,3,8640.0,98.67,0.9,948.42,80,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),9588.42
+CTO-3473,Grande São Paulo (SP),FTTH XGS-PON,Fibra 300 Mbps,155,256,60.7,-20.68,1,6,2,5760.0,111.23,0.9,1861.99,76,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7621.99
+CTO-3474,Grande São Paulo (SP),FWA 5G,Fibra 600 Mbps,67,128,52.7,-19.73,0,8,2,5760.0,127.8,1.42,1459.07,71,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),7219.07
+CTO-3475,Grande São Paulo (SP),FTTH GPON,Fibra 600 Mbps,77,192,40.0,-28.69,0,29,13,37440.0,135.13,4.79,5980.8,32,Crítico (< -27.0 dBm),Ociosa (< 45%),43420.8
+CTO-3476,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,216,256,84.4,-26.47,0,39,11,31680.0,119.37,3.14,9715.38,56,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),41395.38
+CTO-3477,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,139,192,72.5,-20.95,0,11,3,8640.0,118.28,1.6,3156.66,81,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),11796.66
+CTO-3478,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,70,256,27.5,-24.46,0,14,4,11520.0,116.37,2.91,2844.55,47,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),14364.55
+CTO-3479,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,135,192,70.5,-20.83,0,15,4,11520.0,114.59,1.47,2728.85,82,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14248.85
+CTO-3480,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,147,256,57.3,-21.51,1,7,2,5760.0,161.74,0.92,2624.85,91,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),8384.85
+CTO-3481,Rio & Baixada (RJ),FWA 5G,Fibra 600 Mbps,114,128,89.0,-24.29,0,24,7,20160.0,122.14,2.54,4244.02,53,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),24404.02
+CTO-3482,Grande São Paulo (SP),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,81,192,42.0,-20.96,1,7,2,5760.0,159.01,1.35,2086.53,76,Nominal (>= -23.0 dBm),Ociosa (< 45%),7846.53
+CTO-3483,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,150,192,78.2,-25.75,0,27,8,23040.0,114.65,2.67,5510.08,51,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),28550.08
+CTO-3484,Rio & Baixada (RJ),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,89,256,34.7,-26.52,1,10,3,8640.0,153.13,2.29,3745.13,57,Degradado (-23.1 a -27.0 dBm),Ociosa (< 45%),12385.13
+CTO-3485,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,125,256,49.0,-19.01,1,11,3,8640.0,164.38,0.8,1972.56,80,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10612.56
+CTO-3486,Rio & Baixada (RJ),FWA 5G,Fibra 600 Mbps,56,128,43.4,-19.47,1,5,1,2880.0,128.85,1.14,987.09,83,Nominal (>= -23.0 dBm),Ociosa (< 45%),3867.09
+CTO-3487,Rio & Baixada (RJ),FTTH GPON,Fibra 300 Mbps,121,192,62.9,-20.71,0,15,4,11520.0,101.0,1.23,1803.82,75,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13323.82
+CTO-3488,Grande São Paulo (SP),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,216,256,84.2,-21.6,1,12,3,8640.0,164.66,1.05,4481.39,82,Nominal (>= -23.0 dBm),Alta Densidade (>= 75%),13121.39
+CTO-3489,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,178,256,69.6,-28.56,0,51,22,63360.0,118.65,5.12,12975.94,32,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),76335.94
+CTO-3490,Minas Gerais (MG),FTTH GPON,Fibra 300 Mbps,144,192,74.8,-21.24,0,14,4,11520.0,101.75,1.58,2778.02,75,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),14298.02
+CTO-3491,Sul Integrado (PR/SC),FTTH GPON,Fibra 1 Gbps + Wi-Fi 6,155,192,80.5,-27.63,1,27,12,34560.0,153.87,3.13,8958.0,37,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),43518.0
+CTO-3492,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,211,256,82.4,-28.11,0,64,28,80640.0,115.96,5.54,16266.03,28,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),96906.03
+CTO-3493,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,129,192,67.0,-19.33,0,16,4,11520.0,121.75,1.04,1960.08,68,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),13480.08
+CTO-3494,Rio & Baixada (RJ),FTTH XGS-PON,Fibra 300 Mbps,131,192,68.4,-18.54,0,17,5,14400.0,107.38,1.17,1974.98,83,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),16374.98
+CTO-3495,Sul Integrado (PR/SC),FWA 5G,Fibra 300 Mbps,31,128,24.0,-28.63,0,15,7,20160.0,100.42,5.77,2155.46,35,Crítico (< -27.0 dBm),Ociosa (< 45%),22315.46
+CTO-3496,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,111,192,57.6,-29.22,0,36,16,46080.0,125.72,4.39,7351.45,35,Crítico (< -27.0 dBm),Maturação (45% - 74.9%),53431.45
+CTO-3497,Rio & Baixada (RJ),FTTH GPON,Fibra 600 Mbps,214,256,83.6,-23.96,0,40,11,31680.0,130.21,2.94,9830.75,47,Degradado (-23.1 a -27.0 dBm),Alta Densidade (>= 75%),41510.75
+CTO-3498,Minas Gerais (MG),FTTH XGS-PON,Fibra 1 Gbps + Wi-Fi 6,90,192,46.9,-21.23,1,9,3,8640.0,144.66,0.91,1421.72,90,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),10061.72
+CTO-3499,Rio & Baixada (RJ),FWA 5G,Fibra 300 Mbps,70,128,54.6,-21.42,0,7,2,5760.0,106.91,1.38,1239.3,76,Nominal (>= -23.0 dBm),Maturação (45% - 74.9%),6999.3
+CTO-3500,Minas Gerais (MG),FTTH GPON,Fibra 600 Mbps,156,192,81.2,-29.75,0,51,22,63360.0,120.31,4.23,9526.82,24,Crítico (< -27.0 dBm),Alta Densidade (>= 75%),72886.82
